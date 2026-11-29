@@ -7,13 +7,15 @@
   "method": "GET",
   "docs": "https://openlibrary.org/dev/docs/api/books",
   "description": "The work record for Fantastic Mr Fox.",
-  "checkedAt": "2026-11-29T07:23:25.000Z",
-  "ok": true,
-  "status": 200,
-  "latencyMs": 322,
-  "sizeBytes": 2705,
-  "contentType": "application/json",
-  "error": null,
+  "checkedAt": "2026-11-29T17:48:03.000Z",
+  "ok": false,
+  "status": 0,
+  "latencyMs": 3669,
+  "sizeBytes": 0,
+  "error": {
+    "code": "network",
+    "message": "Connection reset"
+  },
   "engine": "api-drift/shape@1",
   "fingerprint": "c5122811b61cb2af",
   "contract": {
@@ -382,30 +384,29 @@
     "summary": "$.literary_forms: new field (object[]) (1 info)"
   },
   "weather": {
-    "condition": "sunny",
-    "headline": "Clear skies",
-    "reason": "Contract unchanged and responding normally.",
-    "since": "2026-11-18T00:56:32.000Z"
+    "condition": "fog",
+    "headline": "Fog",
+    "reason": "Connection reset."
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
-      "uptime": 1,
-      "p50": 272,
-      "p95": 1392
+      "checks": 3,
+      "ok": 2,
+      "uptime": 0.6666666666666666,
+      "p50": 224,
+      "p95": 322
     },
     "d7": {
       "checks": 18,
-      "ok": 17,
-      "uptime": 0.9444444444444444,
+      "ok": 16,
+      "uptime": 0.8888888888888888,
       "p50": 371,
       "p95": 4909
     },
     "d30": {
       "checks": 90,
-      "ok": 87,
-      "uptime": 0.9666666666666667,
+      "ok": 86,
+      "uptime": 0.9555555555555556,
       "p50": 329,
       "p95": 2992
     }
