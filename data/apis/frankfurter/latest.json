@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://frankfurter.dev/",
   "description": "ECB reference rates for USD against INR, EUR and GBP.",
-  "checkedAt": "2026-11-30T22:30:24.000Z",
+  "checkedAt": "2026-12-01T16:02:12.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 152,
-  "sizeBytes": 97,
+  "latencyMs": 773,
+  "sizeBytes": 96,
   "contentType": "application/json; charset=utf-8",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -47,43 +47,43 @@
   },
   "shape": {
     "kind": "object",
-    "count": 99,
+    "count": 100,
     "properties": {
       "amount": {
         "kind": "integer",
-        "count": 99
+        "count": 100
       },
       "base": {
         "kind": "string",
-        "count": 99,
+        "count": 100,
         "formats": [
           "plain"
         ]
       },
       "date": {
         "kind": "string",
-        "count": 99,
+        "count": 100,
         "formats": [
           "date"
         ]
       },
       "rates": {
         "kind": "object",
-        "count": 99,
+        "count": 100,
         "properties": {
           "EUR": {
             "kind": "number",
-            "count": 99,
+            "count": 100,
             "integral": 0
           },
           "GBP": {
             "kind": "number",
-            "count": 99,
+            "count": 100,
             "integral": 0
           },
           "INR": {
             "kind": "number",
-            "count": 99,
+            "count": 100,
             "integral": 8
           }
         }
@@ -91,7 +91,7 @@
     }
   },
   "fieldCount": 7,
-  "samples": 99,
+  "samples": 100,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -102,23 +102,23 @@
   },
   "stats": {
     "d1": {
-      "checks": 3,
-      "ok": 3,
+      "checks": 2,
+      "ok": 2,
       "uptime": 1,
-      "p50": 341,
-      "p95": 405
+      "p50": 152,
+      "p95": 773
     },
     "d7": {
-      "checks": 18,
-      "ok": 18,
+      "checks": 17,
+      "ok": 17,
       "uptime": 1,
-      "p50": 372,
-      "p95": 674
+      "p50": 405,
+      "p95": 773
     },
     "d30": {
-      "checks": 88,
-      "ok": 87,
-      "uptime": 0.9886363636363636,
+      "checks": 86,
+      "ok": 85,
+      "uptime": 0.9883720930232558,
       "p50": 414,
       "p95": 642
     }
