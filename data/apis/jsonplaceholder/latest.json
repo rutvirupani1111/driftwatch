@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://jsonplaceholder.typicode.com/guide/",
   "description": "The fake REST API everyone has used in a tutorial.",
-  "checkedAt": "2026-12-01T16:02:13.000Z",
+  "checkedAt": "2026-12-02T15:07:23.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 194,
+  "latencyMs": 101,
   "sizeBytes": 292,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -35,34 +35,34 @@
   },
   "shape": {
     "kind": "object",
-    "count": 101,
+    "count": 102,
     "properties": {
       "body": {
         "kind": "string",
-        "count": 101,
+        "count": 102,
         "formats": [
           "plain"
         ]
       },
       "id": {
         "kind": "integer",
-        "count": 101
+        "count": 102
       },
       "title": {
         "kind": "string",
-        "count": 101,
+        "count": 102,
         "formats": [
           "plain"
         ]
       },
       "userId": {
         "kind": "integer",
-        "count": 101
+        "count": 102
       }
     }
   },
   "fieldCount": 4,
-  "samples": 101,
+  "samples": 102,
   "firstSeenAt": "2026-10-22T21:45:37.000Z",
   "contractSince": "2026-10-22T22:15:40.000Z",
   "weather": {
@@ -76,19 +76,19 @@
       "checks": 2,
       "ok": 2,
       "uptime": 1,
-      "p50": 147,
+      "p50": 101,
       "p95": 194
     },
     "d7": {
-      "checks": 17,
-      "ok": 17,
+      "checks": 16,
+      "ok": 16,
       "uptime": 1,
       "p50": 83,
       "p95": 561
     },
     "d30": {
-      "checks": 86,
-      "ok": 86,
+      "checks": 84,
+      "ok": 84,
       "uptime": 1,
       "p50": 88,
       "p95": 513
