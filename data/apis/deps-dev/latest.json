@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://docs.deps.dev/api/v3/",
   "description": "Open Source Insights data for react 18.3.1.",
-  "checkedAt": "2026-12-03T17:17:31.000Z",
+  "checkedAt": "2026-12-04T09:40:03.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 87,
+  "latencyMs": 49,
   "sizeBytes": 826,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -111,43 +111,43 @@
   },
   "shape": {
     "kind": "object",
-    "count": 103,
+    "count": 104,
     "properties": {
       "advisoryKeys": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 0,
         "maxItems": 0
       },
       "attestations": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 0,
         "maxItems": 0
       },
       "deprecatedReason": {
         "kind": "string",
-        "count": 103,
+        "count": 104,
         "formats": [
           "empty"
         ]
       },
       "isDefault": {
         "kind": "boolean",
-        "count": 103
+        "count": 104
       },
       "isDeprecated": {
         "kind": "boolean",
-        "count": 103
+        "count": 104
       },
       "licenses": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "string",
-          "count": 103,
+          "count": 104,
           "formats": [
             "plain"
           ]
@@ -155,23 +155,23 @@
       },
       "links": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 4,
         "maxItems": 4,
         "items": {
           "kind": "object",
-          "count": 412,
+          "count": 416,
           "properties": {
             "label": {
               "kind": "string",
-              "count": 412,
+              "count": 416,
               "formats": [
                 "plain"
               ]
             },
             "url": {
               "kind": "string",
-              "count": 412,
+              "count": 416,
               "formats": [
                 "uri"
               ]
@@ -181,19 +181,19 @@
       },
       "publishedAt": {
         "kind": "string",
-        "count": 103,
+        "count": 104,
         "formats": [
           "date-time"
         ]
       },
       "registries": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "string",
-          "count": 103,
+          "count": 104,
           "formats": [
             "uri"
           ]
@@ -201,20 +201,20 @@
       },
       "relatedProjects": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 2,
         "maxItems": 2,
         "items": {
           "kind": "object",
-          "count": 206,
+          "count": 208,
           "properties": {
             "projectKey": {
               "kind": "object",
-              "count": 206,
+              "count": 208,
               "properties": {
                 "id": {
                   "kind": "string",
-                  "count": 206,
+                  "count": 208,
                   "formats": [
                     "plain"
                   ]
@@ -223,14 +223,14 @@
             },
             "relationProvenance": {
               "kind": "string",
-              "count": 206,
+              "count": 208,
               "formats": [
                 "plain"
               ]
             },
             "relationType": {
               "kind": "string",
-              "count": 206,
+              "count": 208,
               "formats": [
                 "plain"
               ]
@@ -240,31 +240,31 @@
       },
       "slsaProvenances": {
         "kind": "array",
-        "count": 103,
+        "count": 104,
         "minItems": 0,
         "maxItems": 0
       },
       "versionKey": {
         "kind": "object",
-        "count": 103,
+        "count": 104,
         "properties": {
           "name": {
             "kind": "string",
-            "count": 103,
+            "count": 104,
             "formats": [
               "plain"
             ]
           },
           "system": {
             "kind": "string",
-            "count": 103,
+            "count": 104,
             "formats": [
               "plain"
             ]
           },
           "version": {
             "kind": "string",
-            "count": 103,
+            "count": 104,
             "formats": [
               "semver"
             ]
@@ -274,7 +274,7 @@
     }
   },
   "fieldCount": 21,
-  "samples": 103,
+  "samples": 104,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-22T22:15:38.000Z",
   "weather": {
@@ -285,24 +285,24 @@
   },
   "stats": {
     "d1": {
-      "checks": 1,
-      "ok": 1,
+      "checks": 2,
+      "ok": 2,
       "uptime": 1,
-      "p50": 87,
+      "p50": 49,
       "p95": 87
     },
     "d7": {
       "checks": 14,
       "ok": 14,
       "uptime": 1,
-      "p50": 129,
+      "p50": 108,
       "p95": 205
     },
     "d30": {
-      "checks": 82,
-      "ok": 82,
+      "checks": 81,
+      "ok": 81,
       "uptime": 1,
-      "p50": 138,
+      "p50": 139,
       "p95": 246
     }
   }
