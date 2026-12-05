@@ -7,13 +7,15 @@
   "method": "GET",
   "docs": "https://wheretheiss.at/w/developer",
   "description": "Live position and velocity of the International Space Station.",
-  "checkedAt": "2026-12-05T11:54:03.000Z",
-  "ok": true,
-  "status": 200,
-  "latencyMs": 5347,
-  "sizeBytes": 313,
-  "contentType": "application/json",
-  "error": null,
+  "checkedAt": "2026-12-05T20:27:29.000Z",
+  "ok": false,
+  "status": 0,
+  "latencyMs": 10311,
+  "sizeBytes": 0,
+  "error": {
+    "code": "network",
+    "message": "Connect Timeout Error (attempted address: api.wheretheiss.at:443, timeout: 10000ms)"
+  },
   "engine": "api-drift/shape@1",
   "fingerprint": "632a99dea1e88ec5",
   "contract": {
@@ -143,32 +145,31 @@
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
-    "condition": "sunny",
-    "headline": "Clear skies",
-    "reason": "Contract unchanged and responding normally.",
-    "since": "2026-10-22T21:45:36.000Z"
+    "condition": "fog",
+    "headline": "Fog",
+    "reason": "Connect Timeout Error (attempted address: api.wheretheiss.at:443, timeout: 10000ms)."
   },
   "stats": {
     "d1": {
-      "checks": 3,
+      "checks": 4,
       "ok": 2,
-      "uptime": 0.6666666666666666,
+      "uptime": 0.5,
       "p50": 5347,
       "p95": 5473
     },
     "d7": {
       "checks": 14,
-      "ok": 13,
-      "uptime": 0.9285714285714286,
+      "ok": 12,
+      "uptime": 0.8571428571428571,
       "p50": 2389,
       "p95": 8662
     },
     "d30": {
       "checks": 81,
-      "ok": 80,
-      "uptime": 0.9876543209876543,
-      "p50": 1022,
-      "p95": 4266
+      "ok": 79,
+      "uptime": 0.9753086419753086,
+      "p50": 1174,
+      "p95": 5210
     }
   }
 }
