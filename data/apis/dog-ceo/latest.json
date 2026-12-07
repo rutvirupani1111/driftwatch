@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://dog.ceo/dog-api/documentation/",
   "description": "A random dog photo URL, the friendliest envelope on the web.",
-  "checkedAt": "2026-12-06T02:19:31.000Z",
+  "checkedAt": "2026-12-07T13:19:00.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 321,
-  "sizeBytes": 94,
+  "latencyMs": 260,
+  "sizeBytes": 91,
   "contentType": "application/json",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -30,18 +30,18 @@
   },
   "shape": {
     "kind": "object",
-    "count": 109,
+    "count": 113,
     "properties": {
       "message": {
         "kind": "string",
-        "count": 109,
+        "count": 113,
         "formats": [
           "uri"
         ]
       },
       "status": {
         "kind": "string",
-        "count": 109,
+        "count": 113,
         "formats": [
           "plain"
         ]
@@ -49,7 +49,7 @@
     }
   },
   "fieldCount": 2,
-  "samples": 109,
+  "samples": 113,
   "firstSeenAt": "2026-10-22T21:45:37.000Z",
   "contractSince": "2026-10-22T22:15:40.000Z",
   "weather": {
@@ -60,25 +60,25 @@
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
+      "checks": 3,
+      "ok": 3,
       "uptime": 1,
-      "p50": 248,
+      "p50": 260,
       "p95": 509
     },
     "d7": {
       "checks": 14,
       "ok": 14,
       "uptime": 1,
-      "p50": 402,
-      "p95": 575
+      "p50": 364,
+      "p95": 635
     },
     "d30": {
-      "checks": 81,
-      "ok": 81,
+      "checks": 77,
+      "ok": 77,
       "uptime": 1,
-      "p50": 403,
-      "p95": 643
+      "p50": 402,
+      "p95": 635
     }
   }
 }
