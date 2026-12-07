@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://huggingface.co/docs/hub/api",
   "description": "Model card metadata for bert-base-uncased.",
-  "checkedAt": "2026-12-06T20:28:55.000Z",
+  "checkedAt": "2026-12-07T02:32:09.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 26,
-  "sizeBytes": 4502,
+  "latencyMs": 120,
+  "sizeBytes": 4504,
   "contentType": "application/json; charset=utf-8",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -184,34 +184,34 @@
   },
   "shape": {
     "kind": "object",
-    "count": 111,
+    "count": 112,
     "properties": {
       "_id": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "author": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "cardData": {
         "kind": "object",
-        "count": 111,
+        "count": 112,
         "properties": {
           "datasets": {
             "kind": "array",
-            "count": 111,
+            "count": 112,
             "minItems": 2,
             "maxItems": 2,
             "items": {
               "kind": "string",
-              "count": 222,
+              "count": 224,
               "formats": [
                 "plain"
               ]
@@ -219,26 +219,26 @@
           },
           "language": {
             "kind": "string",
-            "count": 111,
+            "count": 112,
             "formats": [
               "plain"
             ]
           },
           "license": {
             "kind": "string",
-            "count": 111,
+            "count": 112,
             "formats": [
               "plain"
             ]
           },
           "tags": {
             "kind": "array",
-            "count": 111,
+            "count": 112,
             "minItems": 1,
             "maxItems": 1,
             "items": {
               "kind": "string",
-              "count": 111,
+              "count": 112,
               "formats": [
                 "plain"
               ]
@@ -248,16 +248,16 @@
       },
       "config": {
         "kind": "object",
-        "count": 111,
+        "count": 112,
         "properties": {
           "architectures": {
             "kind": "array",
-            "count": 111,
+            "count": 112,
             "minItems": 1,
             "maxItems": 1,
             "items": {
               "kind": "string",
-              "count": 111,
+              "count": 112,
               "formats": [
                 "plain"
               ]
@@ -265,137 +265,137 @@
           },
           "model_type": {
             "kind": "string",
-            "count": 111,
+            "count": 112,
             "formats": [
               "plain"
             ]
           },
           "tokenizer_config": {
             "kind": "object",
-            "count": 111,
+            "count": 112,
             "properties": {}
           }
         }
       },
       "createdAt": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "date-time"
         ]
       },
       "disabled": {
         "kind": "boolean",
-        "count": 111
+        "count": 112
       },
       "downloads": {
         "kind": "integer",
-        "count": 111
+        "count": 112
       },
       "gated": {
         "kind": "boolean",
-        "count": 111
+        "count": 112
       },
       "id": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "inference": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "lastModified": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "date-time"
         ]
       },
       "library_name": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "likes": {
         "kind": "integer",
-        "count": 111
+        "count": 112
       },
       "mask_token": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "model-index": {
         "kind": "null",
-        "count": 111
+        "count": 112
       },
       "modelId": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "pipeline_tag": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "private": {
         "kind": "boolean",
-        "count": 111
+        "count": 112
       },
       "safetensors": {
         "kind": "object",
-        "count": 111,
+        "count": 112,
         "properties": {
           "parameters": {
             "kind": "object",
-            "count": 111,
+            "count": 112,
             "properties": {
               "F32": {
                 "kind": "integer",
-                "count": 111
+                "count": 112
               }
             }
           },
           "total": {
             "kind": "integer",
-            "count": 111
+            "count": 112
           }
         }
       },
       "sha": {
         "kind": "string",
-        "count": 111,
+        "count": 112,
         "formats": [
           "plain"
         ]
       },
       "siblings": {
         "kind": "array",
-        "count": 111,
+        "count": 112,
         "minItems": 16,
         "maxItems": 16,
         "items": {
           "kind": "object",
-          "count": 1776,
+          "count": 1792,
           "properties": {
             "rfilename": {
               "kind": "string",
-              "count": 1776,
+              "count": 1792,
               "formats": [
                 "plain"
               ]
@@ -405,12 +405,12 @@
       },
       "spaces": {
         "kind": "array",
-        "count": 111,
+        "count": 112,
         "minItems": 100,
         "maxItems": 100,
         "items": {
           "kind": "string",
-          "count": 5550,
+          "count": 5600,
           "formats": [
             "plain"
           ]
@@ -418,12 +418,12 @@
       },
       "tags": {
         "kind": "array",
-        "count": 111,
+        "count": 112,
         "minItems": 20,
         "maxItems": 20,
         "items": {
           "kind": "string",
-          "count": 2220,
+          "count": 2240,
           "formats": [
             "plain"
           ]
@@ -431,25 +431,25 @@
       },
       "transformersInfo": {
         "kind": "object",
-        "count": 111,
+        "count": 112,
         "properties": {
           "auto_model": {
             "kind": "string",
-            "count": 111,
+            "count": 112,
             "formats": [
               "plain"
             ]
           },
           "pipeline_tag": {
             "kind": "string",
-            "count": 111,
+            "count": 112,
             "formats": [
               "plain"
             ]
           },
           "processor": {
             "kind": "string",
-            "count": 111,
+            "count": 112,
             "formats": [
               "plain"
             ]
@@ -458,20 +458,20 @@
       },
       "usedStorage": {
         "kind": "integer",
-        "count": 111
+        "count": 112
       },
       "widgetData": {
         "kind": "array",
-        "count": 111,
+        "count": 112,
         "minItems": 2,
         "maxItems": 2,
         "items": {
           "kind": "object",
-          "count": 222,
+          "count": 224,
           "properties": {
             "text": {
               "kind": "string",
-              "count": 222,
+              "count": 224,
               "formats": [
                 "plain"
               ]
@@ -482,7 +482,7 @@
     }
   },
   "fieldCount": 41,
-  "samples": 111,
+  "samples": 112,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -496,8 +496,8 @@
       "checks": 3,
       "ok": 3,
       "uptime": 1,
-      "p50": 58,
-      "p95": 115
+      "p50": 115,
+      "p95": 120
     },
     "d7": {
       "checks": 14,
