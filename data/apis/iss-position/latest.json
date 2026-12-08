@@ -7,15 +7,13 @@
   "method": "GET",
   "docs": "https://wheretheiss.at/w/developer",
   "description": "Live position and velocity of the International Space Station.",
-  "checkedAt": "2026-12-07T13:18:59.000Z",
-  "ok": false,
-  "status": 0,
-  "latencyMs": 10393,
-  "sizeBytes": 0,
-  "error": {
-    "code": "network",
-    "message": "Connect Timeout Error (attempted address: api.wheretheiss.at:443, timeout: 10000ms)"
-  },
+  "checkedAt": "2026-12-08T04:22:08.000Z",
+  "ok": true,
+  "status": 200,
+  "latencyMs": 1731,
+  "sizeBytes": 312,
+  "contentType": "application/json",
+  "error": null,
   "engine": "api-drift/shape@1",
   "fingerprint": "632a99dea1e88ec5",
   "contract": {
@@ -64,76 +62,76 @@
   },
   "shape": {
     "kind": "object",
-    "count": 110,
+    "count": 111,
     "properties": {
       "altitude": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0
       },
       "daynum": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0
       },
       "footprint": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0
       },
       "id": {
         "kind": "integer",
-        "count": 110
+        "count": 111
       },
       "latitude": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0,
         "negative": true
       },
       "longitude": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0,
         "negative": true
       },
       "name": {
         "kind": "string",
-        "count": 110,
+        "count": 111,
         "formats": [
           "plain"
         ]
       },
       "solar_lat": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0,
         "negative": true
       },
       "solar_lon": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0
       },
       "timestamp": {
         "kind": "integer",
-        "count": 110
+        "count": 111
       },
       "units": {
         "kind": "string",
-        "count": 110,
+        "count": 111,
         "formats": [
           "plain"
         ]
       },
       "velocity": {
         "kind": "number",
-        "count": 110,
+        "count": 111,
         "integral": 0
       },
       "visibility": {
         "kind": "string",
-        "count": 110,
+        "count": 111,
         "formats": [
           "plain"
         ]
@@ -141,21 +139,22 @@
     }
   },
   "fieldCount": 13,
-  "samples": 110,
+  "samples": 111,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
-    "condition": "fog",
-    "headline": "Fog",
-    "reason": "Connect Timeout Error (attempted address: api.wheretheiss.at:443, timeout: 10000ms)."
+    "condition": "sunny",
+    "headline": "Clear skies",
+    "reason": "Contract unchanged and responding normally.",
+    "since": "2026-10-22T21:45:36.000Z"
   },
   "stats": {
     "d1": {
-      "checks": 3,
-      "ok": 2,
-      "uptime": 0.6666666666666666,
-      "p50": 2189,
-      "p95": 5581
+      "checks": 2,
+      "ok": 1,
+      "uptime": 0.5,
+      "p50": 1731,
+      "p95": 1731
     },
     "d7": {
       "checks": 14,
@@ -165,10 +164,10 @@
       "p95": 8662
     },
     "d30": {
-      "checks": 77,
-      "ok": 74,
-      "uptime": 0.961038961038961,
-      "p50": 1406,
+      "checks": 76,
+      "ok": 73,
+      "uptime": 0.9605263157894737,
+      "p50": 1423,
       "p95": 5347
     }
   }
