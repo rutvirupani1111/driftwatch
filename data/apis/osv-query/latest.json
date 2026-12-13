@@ -7,10 +7,10 @@
   "method": "POST",
   "docs": "https://google.github.io/osv.dev/post-v1-query/",
   "description": "Known vulnerabilities for lodash 4.17.20 (a POST endpoint).",
-  "checkedAt": "2026-12-12T14:46:23.000Z",
+  "checkedAt": "2026-12-13T05:57:10.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 162,
+  "latencyMs": 159,
   "sizeBytes": 22476,
   "contentType": "application/json",
   "error": null,
@@ -187,40 +187,40 @@
   },
   "shape": {
     "kind": "object",
-    "count": 121,
+    "count": 122,
     "properties": {
       "vulns": {
         "kind": "array",
-        "count": 121,
+        "count": 122,
         "minItems": 4,
         "maxItems": 5,
         "items": {
           "kind": "object",
-          "count": 504,
+          "count": 508,
           "properties": {
             "affected": {
               "kind": "array",
-              "count": 504,
+              "count": 508,
               "minItems": 4,
               "maxItems": 5,
               "items": {
                 "kind": "object",
-                "count": 2357,
+                "count": 2376,
                 "properties": {
                   "database_specific": {
                     "kind": "object",
-                    "count": 2357,
+                    "count": 2376,
                     "properties": {
                       "last_known_affected_version_range": {
                         "kind": "string",
-                        "count": 687,
+                        "count": 692,
                         "formats": [
                           "plain"
                         ]
                       },
                       "source": {
                         "kind": "string",
-                        "count": 2357,
+                        "count": 2376,
                         "formats": [
                           "uri"
                         ]
@@ -229,25 +229,25 @@
                   },
                   "package": {
                     "kind": "object",
-                    "count": 2357,
+                    "count": 2376,
                     "properties": {
                       "ecosystem": {
                         "kind": "string",
-                        "count": 2357,
+                        "count": 2376,
                         "formats": [
                           "plain"
                         ]
                       },
                       "name": {
                         "kind": "string",
-                        "count": 2357,
+                        "count": 2376,
                         "formats": [
                           "plain"
                         ]
                       },
                       "purl": {
                         "kind": "string",
-                        "count": 2357,
+                        "count": 2376,
                         "formats": [
                           "plain"
                         ]
@@ -256,32 +256,32 @@
                   },
                   "ranges": {
                     "kind": "array",
-                    "count": 2357,
+                    "count": 2376,
                     "minItems": 1,
                     "maxItems": 1,
                     "items": {
                       "kind": "object",
-                      "count": 2357,
+                      "count": 2376,
                       "properties": {
                         "events": {
                           "kind": "array",
-                          "count": 2357,
+                          "count": 2376,
                           "minItems": 2,
                           "maxItems": 2,
                           "items": {
                             "kind": "object",
-                            "count": 4714,
+                            "count": 4752,
                             "properties": {
                               "fixed": {
                                 "kind": "string",
-                                "count": 1851,
+                                "count": 1866,
                                 "formats": [
                                   "semver"
                                 ]
                               },
                               "introduced": {
                                 "kind": "string",
-                                "count": 2357,
+                                "count": 2376,
                                 "formats": [
                                   "numeric-string",
                                   "semver"
@@ -289,7 +289,7 @@
                               },
                               "last_affected": {
                                 "kind": "string",
-                                "count": 506,
+                                "count": 510,
                                 "formats": [
                                   "semver"
                                 ]
@@ -299,7 +299,7 @@
                         },
                         "type": {
                           "kind": "string",
-                          "count": 2357,
+                          "count": 2376,
                           "formats": [
                             "plain"
                           ]
@@ -309,12 +309,12 @@
                   },
                   "versions": {
                     "kind": "array",
-                    "count": 242,
+                    "count": 244,
                     "minItems": 20,
                     "maxItems": 55,
                     "items": {
                       "kind": "string",
-                      "count": 8470,
+                      "count": 8540,
                       "formats": [
                         "ipv4",
                         "plain",
@@ -327,12 +327,12 @@
             },
             "aliases": {
               "kind": "array",
-              "count": 504,
+              "count": 508,
               "minItems": 1,
               "maxItems": 1,
               "items": {
                 "kind": "string",
-                "count": 504,
+                "count": 508,
                 "formats": [
                   "plain"
                 ]
@@ -340,16 +340,16 @@
             },
             "database_specific": {
               "kind": "object",
-              "count": 504,
+              "count": 508,
               "properties": {
                 "cwe_ids": {
                   "kind": "array",
-                  "count": 504,
+                  "count": 508,
                   "minItems": 1,
                   "maxItems": 2,
                   "items": {
                     "kind": "string",
-                    "count": 746,
+                    "count": 752,
                     "formats": [
                       "plain"
                     ]
@@ -357,25 +357,25 @@
                 },
                 "github_reviewed": {
                   "kind": "boolean",
-                  "count": 504
+                  "count": 508
                 },
                 "github_reviewed_at": {
                   "kind": "string",
-                  "count": 504,
+                  "count": 508,
                   "formats": [
                     "date-time"
                   ]
                 },
                 "nvd_published_at": {
                   "kind": "string",
-                  "count": 504,
+                  "count": 508,
                   "formats": [
                     "date-time"
                   ]
                 },
                 "severity": {
                   "kind": "string",
-                  "count": 504,
+                  "count": 508,
                   "formats": [
                     "plain"
                   ]
@@ -384,51 +384,51 @@
             },
             "details": {
               "kind": "string",
-              "count": 504,
+              "count": 508,
               "formats": [
                 "plain"
               ]
             },
             "id": {
               "kind": "string",
-              "count": 504,
+              "count": 508,
               "formats": [
                 "plain"
               ]
             },
             "modified": {
               "kind": "string",
-              "count": 504,
+              "count": 508,
               "formats": [
                 "date-time"
               ]
             },
             "published": {
               "kind": "string",
-              "count": 504,
+              "count": 508,
               "formats": [
                 "date-time"
               ]
             },
             "references": {
               "kind": "array",
-              "count": 504,
+              "count": 508,
               "minItems": 4,
               "maxItems": 93,
               "items": {
                 "kind": "object",
-                "count": 10343,
+                "count": 10436,
                 "properties": {
                   "type": {
                     "kind": "string",
-                    "count": 10343,
+                    "count": 10436,
                     "formats": [
                       "plain"
                     ]
                   },
                   "url": {
                     "kind": "string",
-                    "count": 10343,
+                    "count": 10436,
                     "formats": [
                       "uri"
                     ]
@@ -438,30 +438,30 @@
             },
             "schema_version": {
               "kind": "string",
-              "count": 504,
+              "count": 508,
               "formats": [
                 "semver"
               ]
             },
             "severity": {
               "kind": "array",
-              "count": 504,
+              "count": 508,
               "minItems": 1,
               "maxItems": 2,
               "items": {
                 "kind": "object",
-                "count": 625,
+                "count": 630,
                 "properties": {
                   "score": {
                     "kind": "string",
-                    "count": 625,
+                    "count": 630,
                     "formats": [
                       "plain"
                     ]
                   },
                   "type": {
                     "kind": "string",
-                    "count": 625,
+                    "count": 630,
                     "formats": [
                       "plain"
                     ]
@@ -471,7 +471,7 @@
             },
             "summary": {
               "kind": "string",
-              "count": 504,
+              "count": 508,
               "formats": [
                 "plain"
               ]
@@ -482,7 +482,7 @@
     }
   },
   "fieldCount": 35,
-  "samples": 121,
+  "samples": 122,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-22T22:15:38.000Z",
   "weather": {
@@ -496,21 +496,21 @@
       "checks": 2,
       "ok": 2,
       "uptime": 1,
-      "p50": 162,
-      "p95": 679
+      "p50": 159,
+      "p95": 162
     },
     "d7": {
-      "checks": 14,
-      "ok": 14,
+      "checks": 13,
+      "ok": 13,
       "uptime": 1,
-      "p50": 219,
+      "p50": 206,
       "p95": 679
     },
     "d30": {
-      "checks": 71,
-      "ok": 71,
+      "checks": 70,
+      "ok": 70,
       "uptime": 1,
-      "p50": 232,
+      "p50": 229,
       "p95": 359
     }
   }
