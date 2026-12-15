@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "hugging-face@2026-12-15T11:59:47.000Z",
+    "apiId": "hugging-face",
+    "apiName": "Hugging Face Hub: model",
+    "at": "2026-12-15T11:59:47.000Z",
+    "severity": "info",
+    "summary": "$.hashAlgorithm: new field (string); +1 more (2 info)",
+    "fingerprintBefore": "1841aa5718ef7a32",
+    "fingerprintAfter": "1595698c451c07dc",
+    "changes": [
+      {
+        "path": "$.hashAlgorithm",
+        "kind": "added",
+        "severity": "info",
+        "message": "new field (string)",
+        "after": "string",
+        "afterNode": {
+          "type": "string"
+        }
+      },
+      {
+        "path": "$.storageVersion",
+        "kind": "added",
+        "severity": "info",
+        "message": "new field (integer)",
+        "after": "integer",
+        "afterNode": {
+          "type": "integer"
+        }
+      }
+    ]
+  }
+]
