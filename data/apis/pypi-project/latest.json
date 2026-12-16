@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://docs.pypi.org/api/json/",
   "description": "Project metadata, release files and vulnerabilities for requests. Release versions are collapsed into a <version> map.",
-  "checkedAt": "2026-12-16T05:55:50.000Z",
+  "checkedAt": "2026-12-16T17:11:57.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 31,
+  "latencyMs": 19,
   "sizeBytes": 192973,
   "contentType": "application/json",
   "error": null,
@@ -358,35 +358,35 @@
   },
   "shape": {
     "kind": "object",
-    "count": 126,
+    "count": 127,
     "properties": {
       "info": {
         "kind": "object",
-        "count": 126,
+        "count": 127,
         "properties": {
           "author": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "author_email": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "bugtrack_url": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "classifiers": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 20,
             "maxItems": 20,
             "items": {
               "kind": "string",
-              "count": 2520,
+              "count": 2540,
               "formats": [
                 "plain"
               ]
@@ -394,55 +394,55 @@
           },
           "description": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "description_content_type": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "docs_url": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "download_url": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "downloads": {
             "kind": "object",
-            "count": 126,
+            "count": 127,
             "properties": {
               "last_day": {
                 "kind": "integer",
-                "count": 126,
+                "count": 127,
                 "negative": true
               },
               "last_month": {
                 "kind": "integer",
-                "count": 126,
+                "count": 127,
                 "negative": true
               },
               "last_week": {
                 "kind": "integer",
-                "count": 126,
+                "count": 127,
                 "negative": true
               }
             }
           },
           "dynamic": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 1,
             "maxItems": 1,
             "items": {
               "kind": "string",
-              "count": 126,
+              "count": 127,
               "formats": [
                 "plain"
               ]
@@ -450,31 +450,31 @@
           },
           "home_page": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "keywords": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "license": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "license_expression": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "license_files": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 2,
             "maxItems": 2,
             "items": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "plain"
               ]
@@ -482,54 +482,54 @@
           },
           "maintainer": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "maintainer_email": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "name": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "package_url": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "uri"
             ]
           },
           "platform": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "project_url": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "uri"
             ]
           },
           "project_urls": {
             "kind": "object",
-            "count": 126,
+            "count": 127,
             "properties": {
               "Documentation": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "uri"
                 ]
               },
               "Source": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "uri"
                 ]
@@ -538,12 +538,12 @@
           },
           "provides_extra": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 3,
             "maxItems": 3,
             "items": {
               "kind": "string",
-              "count": 378,
+              "count": 381,
               "formats": [
                 "plain"
               ]
@@ -551,19 +551,19 @@
           },
           "release_url": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "uri"
             ]
           },
           "requires_dist": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 6,
             "maxItems": 6,
             "items": {
               "kind": "string",
-              "count": 756,
+              "count": 762,
               "formats": [
                 "plain"
               ]
@@ -571,66 +571,66 @@
           },
           "requires_python": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "summary": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "version": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "semver"
             ]
           },
           "yanked": {
             "kind": "boolean",
-            "count": 126
+            "count": 127
           },
           "yanked_reason": {
             "kind": "null",
-            "count": 126
+            "count": 127
           }
         }
       },
       "last_serial": {
         "kind": "integer",
-        "count": 126
+        "count": 127
       },
       "ownership": {
         "kind": "object",
-        "count": 126,
+        "count": 127,
         "properties": {
           "organization": {
             "kind": "null",
-            "count": 126
+            "count": 127
           },
           "roles": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 3,
             "maxItems": 3,
             "items": {
               "kind": "object",
-              "count": 378,
+              "count": 381,
               "properties": {
                 "role": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "plain"
                   ]
                 },
                 "user": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "plain"
                   ]
@@ -642,20 +642,20 @@
       },
       "releases": {
         "kind": "object",
-        "count": 126,
+        "count": 127,
         "properties": {
           "<version>": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 3,
             "maxItems": 3,
             "items": {
               "kind": "object",
-              "count": 378,
+              "count": 381,
               "properties": {
                 "comment_text": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "empty"
                   ]
@@ -665,15 +665,15 @@
                   "variants": [
                     {
                       "kind": "boolean",
-                      "count": 252
+                      "count": 254
                     },
                     {
                       "kind": "object",
-                      "count": 126,
+                      "count": 127,
                       "properties": {
                         "sha256": {
                           "kind": "string",
-                          "count": 126,
+                          "count": 127,
                           "formats": [
                             "plain"
                           ]
@@ -684,25 +684,25 @@
                 },
                 "digests": {
                   "kind": "object",
-                  "count": 378,
+                  "count": 381,
                   "properties": {
                     "blake2b_256": {
                       "kind": "string",
-                      "count": 378,
+                      "count": 381,
                       "formats": [
                         "plain"
                       ]
                     },
                     "md5": {
                       "kind": "string",
-                      "count": 378,
+                      "count": 381,
                       "formats": [
                         "plain"
                       ]
                     },
                     "sha256": {
                       "kind": "string",
-                      "count": 378,
+                      "count": 381,
                       "formats": [
                         "plain"
                       ]
@@ -711,37 +711,37 @@
                 },
                 "downloads": {
                   "kind": "integer",
-                  "count": 378,
+                  "count": 381,
                   "negative": true
                 },
                 "filename": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "plain"
                   ]
                 },
                 "has_sig": {
                   "kind": "boolean",
-                  "count": 378
+                  "count": 381
                 },
                 "md5_digest": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "plain"
                   ]
                 },
                 "packagetype": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "plain"
                   ]
                 },
                 "python_version": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "numeric-string",
                     "plain"
@@ -749,43 +749,43 @@
                 },
                 "requires_python": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "plain"
                   ]
                 },
                 "size": {
                   "kind": "integer",
-                  "count": 378
+                  "count": 381
                 },
                 "upload_time": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "date-time"
                   ]
                 },
                 "upload_time_iso_8601": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "date-time"
                   ]
                 },
                 "url": {
                   "kind": "string",
-                  "count": 378,
+                  "count": 381,
                   "formats": [
                     "uri"
                   ]
                 },
                 "yanked": {
                   "kind": "boolean",
-                  "count": 378
+                  "count": 381
                 },
                 "yanked_reason": {
                   "kind": "null",
-                  "count": 378
+                  "count": 381
                 }
               }
             }
@@ -794,31 +794,31 @@
       },
       "urls": {
         "kind": "array",
-        "count": 126,
+        "count": 127,
         "minItems": 2,
         "maxItems": 2,
         "items": {
           "kind": "object",
-          "count": 252,
+          "count": 254,
           "properties": {
             "comment_text": {
               "kind": "null",
-              "count": 252
+              "count": 254
             },
             "core-metadata": {
               "kind": "union",
               "variants": [
                 {
                   "kind": "boolean",
-                  "count": 126
+                  "count": 127
                 },
                 {
                   "kind": "object",
-                  "count": 126,
+                  "count": 127,
                   "properties": {
                     "sha256": {
                       "kind": "string",
-                      "count": 126,
+                      "count": 127,
                       "formats": [
                         "plain"
                       ]
@@ -829,25 +829,25 @@
             },
             "digests": {
               "kind": "object",
-              "count": 252,
+              "count": 254,
               "properties": {
                 "blake2b_256": {
                   "kind": "string",
-                  "count": 252,
+                  "count": 254,
                   "formats": [
                     "plain"
                   ]
                 },
                 "md5": {
                   "kind": "string",
-                  "count": 252,
+                  "count": 254,
                   "formats": [
                     "plain"
                   ]
                 },
                 "sha256": {
                   "kind": "string",
-                  "count": 252,
+                  "count": 254,
                   "formats": [
                     "plain"
                   ]
@@ -856,94 +856,94 @@
             },
             "downloads": {
               "kind": "integer",
-              "count": 252,
+              "count": 254,
               "negative": true
             },
             "filename": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "plain"
               ]
             },
             "has_sig": {
               "kind": "boolean",
-              "count": 252
+              "count": 254
             },
             "md5_digest": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "plain"
               ]
             },
             "packagetype": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "plain"
               ]
             },
             "python_version": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "plain"
               ]
             },
             "requires_python": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "plain"
               ]
             },
             "size": {
               "kind": "integer",
-              "count": 252
+              "count": 254
             },
             "upload_time": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "date-time"
               ]
             },
             "upload_time_iso_8601": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "date-time"
               ]
             },
             "url": {
               "kind": "string",
-              "count": 252,
+              "count": 254,
               "formats": [
                 "uri"
               ]
             },
             "yanked": {
               "kind": "boolean",
-              "count": 252
+              "count": 254
             },
             "yanked_reason": {
               "kind": "null",
-              "count": 252
+              "count": 254
             }
           }
         }
       },
       "vulnerabilities": {
         "kind": "array",
-        "count": 126,
+        "count": 127,
         "minItems": 0,
         "maxItems": 0
       }
     }
   },
   "fieldCount": 86,
-  "samples": 126,
+  "samples": 127,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:37.000Z",
   "weather": {
@@ -957,12 +957,12 @@
       "checks": 2,
       "ok": 2,
       "uptime": 1,
-      "p50": 31,
-      "p95": 38
+      "p50": 19,
+      "p95": 31
     },
     "d7": {
-      "checks": 10,
-      "ok": 10,
+      "checks": 11,
+      "ok": 11,
       "uptime": 1,
       "p50": 35,
       "p95": 47

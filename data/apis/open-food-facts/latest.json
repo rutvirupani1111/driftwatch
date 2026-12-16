@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
   "description": "A selected set of fields for one well-known product.",
-  "checkedAt": "2026-12-16T05:55:50.000Z",
+  "checkedAt": "2026-12-16T17:11:58.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 640,
+  "latencyMs": 757,
   "sizeBytes": 1551,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -213,34 +213,34 @@
   },
   "shape": {
     "kind": "object",
-    "count": 126,
+    "count": 127,
     "properties": {
       "code": {
         "kind": "string",
-        "count": 126,
+        "count": 127,
         "formats": [
           "numeric-string"
         ]
       },
       "product": {
         "kind": "object",
-        "count": 126,
+        "count": 127,
         "properties": {
           "brands": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "categories_tags": {
             "kind": "array",
-            "count": 126,
+            "count": 127,
             "minItems": 8,
             "maxItems": 8,
             "items": {
               "kind": "string",
-              "count": 1008,
+              "count": 1016,
               "formats": [
                 "plain"
               ]
@@ -248,293 +248,293 @@
           },
           "code": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "numeric-string"
             ]
           },
           "image_url": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "uri"
             ]
           },
           "nutriments": {
             "kind": "object",
-            "count": 126,
+            "count": 127,
             "properties": {
               "added-sugars": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "added-sugars_100g": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "added-sugars_modifier": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "added-sugars_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "added-sugars_value": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "carbohydrates": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "carbohydrates_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "carbohydrates_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "carbohydrates_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "energy": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy-kcal": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy-kcal_100g": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy-kcal_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "energy-kcal_value": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy-kj": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy-kj_100g": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy-kj_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "energy-kj_value": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy_100g": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "energy_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "energy_value": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "fat": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "fat_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "fat_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "fat_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "fruits-vegetables-legumes-estimate-from-ingredients_100g": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "fruits-vegetables-nuts-estimate-from-ingredients_100g": {
                 "kind": "integer",
-                "count": 126
+                "count": 127
               },
               "proteins": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "proteins_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "proteins_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "proteins_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "salt": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "salt_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "salt_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "salt_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "saturated-fat": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "saturated-fat_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "saturated-fat_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "saturated-fat_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "sodium": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "sodium_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "sodium_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "sodium_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "sugars": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "sugars_100g": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               },
               "sugars_unit": {
                 "kind": "string",
-                "count": 126,
+                "count": 127,
                 "formats": [
                   "plain"
                 ]
               },
               "sugars_value": {
                 "kind": "number",
-                "count": 126,
+                "count": 127,
                 "integral": 0
               }
             }
           },
           "nutriscore_grade": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "nutrition_data": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "nutrition_data_prepared_per": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
           },
           "product_name": {
             "kind": "string",
-            "count": 126,
+            "count": 127,
             "formats": [
               "plain"
             ]
@@ -543,11 +543,11 @@
       },
       "status": {
         "kind": "integer",
-        "count": 126
+        "count": 127
       },
       "status_verbose": {
         "kind": "string",
-        "count": 126,
+        "count": 127,
         "formats": [
           "plain"
         ]
@@ -555,7 +555,7 @@
     }
   },
   "fieldCount": 60,
-  "samples": 126,
+  "samples": 127,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:40.000Z",
   "weather": {
@@ -570,20 +570,20 @@
       "ok": 2,
       "uptime": 1,
       "p50": 640,
-      "p95": 788
+      "p95": 757
     },
     "d7": {
-      "checks": 10,
-      "ok": 10,
+      "checks": 11,
+      "ok": 11,
       "uptime": 1,
-      "p50": 734,
+      "p50": 757,
       "p95": 1115
     },
     "d30": {
       "checks": 65,
       "ok": 65,
       "uptime": 1,
-      "p50": 788,
+      "p50": 781,
       "p95": 993
     }
   }
