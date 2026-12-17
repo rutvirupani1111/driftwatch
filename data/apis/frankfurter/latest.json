@@ -7,13 +7,15 @@
   "method": "GET",
   "docs": "https://frankfurter.dev/",
   "description": "ECB reference rates for USD against INR, EUR and GBP.",
-  "checkedAt": "2026-12-16T17:11:57.000Z",
-  "ok": true,
-  "status": 200,
-  "latencyMs": 499,
-  "sizeBytes": 96,
-  "contentType": "application/json; charset=utf-8",
-  "error": null,
+  "checkedAt": "2026-12-17T00:01:58.000Z",
+  "ok": false,
+  "status": 0,
+  "latencyMs": 15002,
+  "sizeBytes": 0,
+  "error": {
+    "code": "timeout",
+    "message": "Timed out after 15 s"
+  },
   "engine": "api-drift/shape@1",
   "fingerprint": "5657fe79bb8cb50c",
   "contract": {
@@ -95,31 +97,30 @@
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
-    "condition": "sunny",
-    "headline": "Clear skies",
-    "reason": "Contract unchanged and responding normally.",
-    "since": "2026-10-22T21:45:36.000Z"
+    "condition": "fog",
+    "headline": "Fog",
+    "reason": "Timed out after 15 s."
   },
   "stats": {
     "d1": {
-      "checks": 2,
+      "checks": 3,
       "ok": 2,
-      "uptime": 1,
+      "uptime": 0.6666666666666666,
       "p50": 339,
       "p95": 499
     },
     "d7": {
       "checks": 11,
-      "ok": 11,
-      "uptime": 1,
-      "p50": 386,
+      "ok": 10,
+      "uptime": 0.9090909090909091,
+      "p50": 339,
       "p95": 9403
     },
     "d30": {
       "checks": 65,
-      "ok": 65,
-      "uptime": 1,
-      "p50": 388,
+      "ok": 64,
+      "uptime": 0.9846153846153847,
+      "p50": 386,
       "p95": 674
     }
   }
