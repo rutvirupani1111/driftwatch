@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T12:59:06.857Z",
-  "durationMs": 1505,
+  "generatedAt": "2026-12-17T19:44:30.791Z",
+  "durationMs": 2620,
   "engine": "api-drift/shape@1",
   "site": {
     "title": "Driftwatch",
@@ -14,8 +14,8 @@
   "counts": {
     "storm": 1,
     "fog": 0,
-    "partly-cloudy": 1,
-    "sunny": 23
+    "partly-cloudy": 2,
+    "sunny": 22
   },
   "categories": [
     "Developer platforms",
@@ -42,14 +42,13 @@
       "since": "2026-10-29T05:45:42.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 366,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 463,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 368,
+      "p50_7d": 397,
       "p95_7d": 554,
       "spark": [
-        464,
         292,
         367,
         457,
@@ -72,7 +71,8 @@
         334,
         554,
         460,
-        366
+        366,
+        463
       ],
       "lastChange": {
         "id": "github-repo@2026-10-29T05:45:42.000Z",
@@ -99,14 +99,13 @@
       "since": "2026-10-22T21:45:34.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 159,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 198,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 189,
+      "p50_7d": 198,
       "p95_7d": 255,
       "spark": [
-        206,
         153,
         157,
         208,
@@ -129,7 +128,8 @@
         138,
         227,
         201,
-        159
+        159,
+        198
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -150,14 +150,13 @@
       "since": "2026-10-22T21:45:34.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 145,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 162,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 130,
+      "p50_7d": 133,
       "p95_7d": 177,
       "spark": [
-        195,
         114,
         104,
         122,
@@ -180,7 +179,8 @@
         93,
         176,
         177,
-        145
+        145,
+        162
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -201,14 +201,13 @@
       "since": "2026-10-22T21:45:34.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 119,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 183,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 111,
+      "p50_7d": 119,
       "p95_7d": 213,
       "spark": [
-        176,
         96,
         132,
         162,
@@ -231,7 +230,8 @@
         105,
         213,
         192,
-        119
+        119,
+        183
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -252,14 +252,13 @@
       "since": "2026-10-22T21:45:34.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 56,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 50,
       "uptime7d": 1,
       "uptime30d": 1,
       "p50_7d": 54,
       "p95_7d": 149,
       "spark": [
-        138,
         40,
         44,
         39,
@@ -282,7 +281,8 @@
         40,
         81,
         52,
-        56
+        56,
+        50
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -303,14 +303,13 @@
       "since": "2026-10-22T21:45:34.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 30,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 49,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 30,
+      "p50_7d": 31,
       "p95_7d": 70,
       "spark": [
-        27,
         65,
         70,
         25,
@@ -333,7 +332,8 @@
         19,
         26,
         70,
-        30
+        30,
+        49
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -348,20 +348,19 @@
       "method": "GET",
       "docs": "https://crates.io/data-access",
       "description": "Crate metadata for serde (crates.io requires a User-Agent).",
-      "condition": "sunny",
-      "headline": "Clear skies",
-      "reason": "Contract unchanged and responding normally.",
-      "since": "2026-10-22T21:45:34.000Z",
+      "condition": "partly-cloudy",
+      "headline": "Partly cloudy",
+      "reason": "$.crate.max_stable_version: now string<semver> (baseline only saw null) (1 info)",
+      "since": "2026-12-17T19:44:28.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 113,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 300,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 113,
+      "p50_7d": 134,
       "p95_7d": 352,
       "spark": [
-        326,
         203,
         72,
         99,
@@ -384,12 +383,19 @@
         196,
         324,
         266,
-        113
+        113,
+        300
       ],
-      "changes7d": 0,
-      "changes30d": 0,
+      "lastChange": {
+        "id": "crates-io@2026-12-17T19:44:28.000Z",
+        "at": "2026-12-17T19:44:28.000Z",
+        "severity": "info",
+        "summary": "$.crate.max_stable_version: now string<semver> (baseline only saw null) (1 info)"
+      },
+      "changes7d": 1,
+      "changes30d": 1,
       "fieldCount": 43,
-      "fingerprint": "549de280e836f84f"
+      "fingerprint": "7454a22acfc346db"
     },
     {
       "id": "homebrew",
@@ -405,14 +411,13 @@
       "since": "2026-12-17T05:49:28.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 28,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 294,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 134,
+      "p50_7d": 148,
       "p95_7d": 340,
       "spark": [
-        409,
         253,
         159,
         172,
@@ -435,7 +440,8 @@
         162,
         194,
         92,
-        28
+        28,
+        294
       ],
       "lastChange": {
         "id": "homebrew@2026-12-17T05:49:28.000Z",
@@ -462,14 +468,13 @@
       "since": "2026-10-22T21:45:34.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 190,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 247,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 226,
+      "p50_7d": 232,
       "p95_7d": 790,
       "spark": [
-        777,
         245,
         403,
         207,
@@ -492,7 +497,8 @@
         537,
         790,
         516,
-        190
+        190,
+        247
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -513,14 +519,13 @@
       "since": "2026-10-22T21:45:35.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 88,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 142,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 97,
+      "p50_7d": 98,
       "p95_7d": 203,
       "spark": [
-        80,
         165,
         171,
         160,
@@ -543,7 +548,8 @@
         97,
         77,
         203,
-        88
+        88,
+        142
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -564,14 +570,13 @@
       "since": "2026-10-22T21:45:35.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 236,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 385,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 207,
+      "p50_7d": 217,
       "p95_7d": 679,
       "spark": [
-        229,
         312,
         219,
         285,
@@ -594,7 +599,8 @@
         200,
         217,
         207,
-        236
+        236,
+        385
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -615,14 +621,13 @@
       "since": "2026-10-29T12:58:25.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 125,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 194,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 181,
+      "p50_7d": 182,
       "p95_7d": 1753,
       "spark": [
-        226,
         1197,
         1377,
         474,
@@ -645,7 +650,8 @@
         1753,
         303,
         228,
-        125
+        125,
+        194
       ],
       "lastChange": {
         "id": "wikipedia-random@2026-10-29T12:58:25.000Z",
@@ -672,14 +678,13 @@
       "since": "2026-11-18T00:56:32.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 299,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 2057,
       "uptime7d": 1,
-      "uptime30d": 0.9545454545454546,
-      "p50_7d": 299,
-      "p95_7d": 492,
+      "uptime30d": 0.9696969696969697,
+      "p50_7d": 336,
+      "p95_7d": 2057,
       "spark": [
-        124,
         2095,
         4830,
         3482,
@@ -702,7 +707,8 @@
         336,
         123,
         352,
-        299
+        299,
+        2057
       ],
       "lastChange": {
         "id": "open-library@2026-11-18T00:56:32.000Z",
@@ -729,14 +735,13 @@
       "since": "2026-10-22T21:45:35.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 121,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 184,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 121,
+      "p50_7d": 124,
       "p95_7d": 895,
       "spark": [
-        142,
         115,
         163,
         192,
@@ -759,7 +764,8 @@
         87,
         117,
         192,
-        121
+        121,
+        184
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -780,14 +786,13 @@
       "since": "2026-12-15T11:59:47.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 41,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 115,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 104,
+      "p50_7d": 105,
       "p95_7d": 250,
       "spark": [
-        116,
         29,
         58,
         115,
@@ -810,7 +815,8 @@
         123,
         104,
         120,
-        41
+        41,
+        115
       ],
       "lastChange": {
         "id": "hugging-face@2026-12-15T11:59:47.000Z",
@@ -837,14 +843,13 @@
       "since": "2026-10-22T21:45:35.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 69,
+      "checkedAt": "2026-12-17T19:44:28.000Z",
+      "latencyMs": 78,
       "uptime7d": 1,
       "uptime30d": 0.9393939393939394,
       "p50_7d": 83,
       "p95_7d": 278,
       "spark": [
-        131,
         66,
         177,
         67,
@@ -867,7 +872,8 @@
         77,
         147,
         278,
-        69
+        69,
+        78
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -888,14 +894,13 @@
       "since": "2026-10-22T21:45:36.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 223,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 291,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 223,
+      "p50_7d": 231,
       "p95_7d": 652,
       "spark": [
-        270,
         237,
         223,
         109,
@@ -918,7 +923,8 @@
         652,
         491,
         136,
-        223
+        223,
+        291
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -939,14 +945,13 @@
       "since": "2026-10-22T21:45:36.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 473,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 1336,
       "uptime7d": 1,
       "uptime30d": 0.9545454545454546,
       "p50_7d": 1433,
       "p95_7d": 9491,
       "spark": [
-        5347,
         null,
         2046,
         3150,
@@ -969,7 +974,8 @@
         2645,
         504,
         1433,
-        473
+        473,
+        1336
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -990,14 +996,13 @@
       "since": "2026-10-22T21:45:36.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:05.000Z",
-      "latencyMs": 212,
-      "uptime7d": 0.9166666666666666,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 390,
+      "uptime7d": 0.9230769230769231,
       "uptime30d": 0.9848484848484849,
       "p50_7d": 235,
       "p95_7d": 9403,
       "spark": [
-        596,
         68,
         98,
         388,
@@ -1020,7 +1025,8 @@
         499,
         null,
         130,
-        212
+        212,
+        390
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -1041,14 +1047,13 @@
       "since": "2026-10-22T21:45:36.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:06.000Z",
-      "latencyMs": 280,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 276,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 143,
+      "p50_7d": 151,
       "p95_7d": 280,
       "spark": [
-        277,
         172,
         81,
         126,
@@ -1071,7 +1076,8 @@
         135,
         218,
         151,
-        280
+        280,
+        276
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -1092,14 +1098,13 @@
       "since": "2026-10-22T21:45:36.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:06.000Z",
-      "latencyMs": 174,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 76,
       "uptime7d": 1,
       "uptime30d": 1,
       "p50_7d": 134,
       "p95_7d": 589,
       "spark": [
-        134,
         143,
         136,
         190,
@@ -1122,7 +1127,8 @@
         589,
         220,
         194,
-        174
+        174,
+        76
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -1143,14 +1149,13 @@
       "since": "2026-10-22T21:45:36.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:06.000Z",
-      "latencyMs": 704,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 952,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 734,
+      "p50_7d": 757,
       "p95_7d": 987,
       "spark": [
-        993,
         551,
         701,
         934,
@@ -1173,7 +1178,8 @@
         757,
         987,
         833,
-        704
+        704,
+        952
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -1194,14 +1200,13 @@
       "since": "2026-11-17T15:57:59.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:06.000Z",
-      "latencyMs": 46,
+      "checkedAt": "2026-12-17T19:44:29.000Z",
+      "latencyMs": 513,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 46,
+      "p50_7d": 86,
       "p95_7d": 544,
       "spark": [
-        107,
         33,
         26,
         33,
@@ -1224,7 +1229,8 @@
         359,
         162,
         544,
-        46
+        46,
+        513
       ],
       "lastChange": {
         "id": "pokeapi@2026-11-17T15:57:59.000Z",
@@ -1233,7 +1239,7 @@
         "summary": "$.moves[].version_group_details[].enhancement_level: new field (null) (1 info)"
       },
       "changes7d": 0,
-      "changes30d": 1,
+      "changes30d": 0,
       "fieldCount": 392,
       "fingerprint": "4fdad737b511a54d"
     },
@@ -1251,14 +1257,13 @@
       "since": "2026-10-22T21:45:37.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:06.000Z",
-      "latencyMs": 29,
+      "checkedAt": "2026-12-17T19:44:30.000Z",
+      "latencyMs": 49,
       "uptime7d": 1,
       "uptime30d": 1,
       "p50_7d": 69,
       "p95_7d": 506,
       "spark": [
-        98,
         29,
         51,
         79,
@@ -1281,7 +1286,8 @@
         175,
         91,
         506,
-        29
+        29,
+        49
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -1302,14 +1308,13 @@
       "since": "2026-10-22T21:45:37.000Z",
       "ok": true,
       "status": 200,
-      "checkedAt": "2026-12-17T12:59:06.000Z",
-      "latencyMs": 271,
+      "checkedAt": "2026-12-17T19:44:30.000Z",
+      "latencyMs": 392,
       "uptime7d": 1,
       "uptime30d": 1,
-      "p50_7d": 271,
+      "p50_7d": 331,
       "p95_7d": 491,
       "spark": [
-        509,
         248,
         321,
         635,
@@ -1332,7 +1337,8 @@
         403,
         331,
         456,
-        271
+        271,
+        392
       ],
       "changes7d": 0,
       "changes30d": 0,
@@ -1350,7 +1356,7 @@
       "docker-hub": "cccccccccccccccccccccccccccccc",
       "npm-registry": "cccccccccccccccccccccccccccccc",
       "pypi-project": "cccccccccccccccccccccccccccccc",
-      "crates-io": "cccccccccccccccccccccccccccccc",
+      "crates-io": "ccccccccccccccccccccccccccccci",
       "homebrew": "cccccccccicccccccccccccccccccb",
       "jsdelivr": "cccccccccccccccccccccccccccccc",
       "deps-dev": "cccccccccccccccccccccccccccccc",
@@ -1372,6 +1378,21 @@
     }
   },
   "recent": [
+    {
+      "id": "crates-io@2026-12-17T19:44:28.000Z",
+      "apiId": "crates-io",
+      "apiName": "crates.io: serde",
+      "at": "2026-12-17T19:44:28.000Z",
+      "severity": "info",
+      "summary": "$.crate.max_stable_version: now string<semver> (baseline only saw null) (1 info)",
+      "fingerprintBefore": "549de280e836f84f",
+      "fingerprintAfter": "7454a22acfc346db",
+      "counts": {
+        "breaking": 0,
+        "risky": 0,
+        "info": 1
+      }
+    },
     {
       "id": "homebrew@2026-12-17T05:49:28.000Z",
       "apiId": "homebrew",

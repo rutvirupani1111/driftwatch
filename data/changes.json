@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-17T12:59:06.857Z",
+  "generatedAt": "2026-12-17T19:44:30.791Z",
   "events": [
+    {
+      "id": "crates-io@2026-12-17T19:44:28.000Z",
+      "apiId": "crates-io",
+      "apiName": "crates.io: serde",
+      "at": "2026-12-17T19:44:28.000Z",
+      "severity": "info",
+      "summary": "$.crate.max_stable_version: now string<semver> (baseline only saw null) (1 info)",
+      "fingerprintBefore": "549de280e836f84f",
+      "fingerprintAfter": "7454a22acfc346db",
+      "changes": [
+        {
+          "path": "$.crate.max_stable_version",
+          "kind": "type-learned",
+          "severity": "info",
+          "message": "now string<semver> (baseline only saw null)",
+          "before": "null",
+          "after": "string<semver>",
+          "beforeNode": {
+            "type": "null"
+          },
+          "afterNode": {
+            "type": "string",
+            "format": "semver"
+          }
+        }
+      ]
+    },
     {
       "id": "homebrew@2026-12-17T05:49:28.000Z",
       "apiId": "homebrew",
