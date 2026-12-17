@@ -7,15 +7,13 @@
   "method": "GET",
   "docs": "https://frankfurter.dev/",
   "description": "ECB reference rates for USD against INR, EUR and GBP.",
-  "checkedAt": "2026-12-17T00:01:58.000Z",
-  "ok": false,
-  "status": 0,
-  "latencyMs": 15002,
-  "sizeBytes": 0,
-  "error": {
-    "code": "timeout",
-    "message": "Timed out after 15 s"
-  },
+  "checkedAt": "2026-12-17T05:49:28.000Z",
+  "ok": true,
+  "status": 200,
+  "latencyMs": 130,
+  "sizeBytes": 96,
+  "contentType": "application/json; charset=utf-8",
+  "error": null,
   "engine": "api-drift/shape@1",
   "fingerprint": "5657fe79bb8cb50c",
   "contract": {
@@ -49,43 +47,43 @@
   },
   "shape": {
     "kind": "object",
-    "count": 126,
+    "count": 127,
     "properties": {
       "amount": {
         "kind": "integer",
-        "count": 126
+        "count": 127
       },
       "base": {
         "kind": "string",
-        "count": 126,
+        "count": 127,
         "formats": [
           "plain"
         ]
       },
       "date": {
         "kind": "string",
-        "count": 126,
+        "count": 127,
         "formats": [
           "date"
         ]
       },
       "rates": {
         "kind": "object",
-        "count": 126,
+        "count": 127,
         "properties": {
           "EUR": {
             "kind": "number",
-            "count": 126,
+            "count": 127,
             "integral": 0
           },
           "GBP": {
             "kind": "number",
-            "count": 126,
+            "count": 127,
             "integral": 0
           },
           "INR": {
             "kind": "number",
-            "count": 126,
+            "count": 127,
             "integral": 9
           }
         }
@@ -93,26 +91,27 @@
     }
   },
   "fieldCount": 7,
-  "samples": 126,
+  "samples": 127,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
-    "condition": "fog",
-    "headline": "Fog",
-    "reason": "Timed out after 15 s."
+    "condition": "sunny",
+    "headline": "Clear skies",
+    "reason": "Contract unchanged and responding normally.",
+    "since": "2026-10-22T21:45:36.000Z"
   },
   "stats": {
     "d1": {
-      "checks": 3,
-      "ok": 2,
-      "uptime": 0.6666666666666666,
+      "checks": 4,
+      "ok": 3,
+      "uptime": 0.75,
       "p50": 339,
       "p95": 499
     },
     "d7": {
-      "checks": 11,
-      "ok": 10,
-      "uptime": 0.9090909090909091,
+      "checks": 12,
+      "ok": 11,
+      "uptime": 0.9166666666666666,
       "p50": 339,
       "p95": 9403
     },
@@ -120,7 +119,7 @@
       "checks": 65,
       "ok": 64,
       "uptime": 0.9846153846153847,
-      "p50": 386,
+      "p50": 380,
       "p95": 674
     }
   }
