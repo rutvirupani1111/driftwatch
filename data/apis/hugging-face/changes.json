@@ -30,5 +30,27 @@
         }
       }
     ]
+  },
+  {
+    "id": "hugging-face@2026-12-18T00:31:56.000Z",
+    "apiId": "hugging-face",
+    "apiName": "Hugging Face Hub: model",
+    "at": "2026-12-18T00:31:56.000Z",
+    "severity": "info",
+    "summary": "$.safetensors.totalFileSize: new field (integer) (1 info)",
+    "fingerprintBefore": "1595698c451c07dc",
+    "fingerprintAfter": "6d1f2cc02bd61770",
+    "changes": [
+      {
+        "path": "$.safetensors.totalFileSize",
+        "kind": "added",
+        "severity": "info",
+        "message": "new field (integer)",
+        "after": "integer",
+        "afterNode": {
+          "type": "integer"
+        }
+      }
+    ]
   }
 ]
