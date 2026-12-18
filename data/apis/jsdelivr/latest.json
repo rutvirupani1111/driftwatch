@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://www.jsdelivr.com/docs/data.jsdelivr.com",
   "description": "Monthly CDN hits and bandwidth for react. Daily keys are collapsed into a <date> map.",
-  "checkedAt": "2026-12-18T17:42:29.000Z",
+  "checkedAt": "2026-12-18T21:57:17.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 248,
+  "latencyMs": 398,
   "sizeBytes": 2183,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -108,114 +108,114 @@
   },
   "shape": {
     "kind": "object",
-    "count": 134,
+    "count": 135,
     "properties": {
       "bandwidth": {
         "kind": "object",
-        "count": 134,
+        "count": 135,
         "properties": {
           "dates": {
             "kind": "object",
-            "count": 134,
+            "count": 135,
             "properties": {
               "<date>": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               }
             }
           },
           "prev": {
             "kind": "object",
-            "count": 134,
+            "count": 135,
             "properties": {
               "rank": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               },
               "total": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               },
               "typeRank": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               }
             }
           },
           "rank": {
             "kind": "integer",
-            "count": 134
+            "count": 135
           },
           "total": {
             "kind": "integer",
-            "count": 134
+            "count": 135
           },
           "typeRank": {
             "kind": "integer",
-            "count": 134
+            "count": 135
           }
         }
       },
       "hits": {
         "kind": "object",
-        "count": 134,
+        "count": 135,
         "properties": {
           "dates": {
             "kind": "object",
-            "count": 134,
+            "count": 135,
             "properties": {
               "<date>": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               }
             }
           },
           "prev": {
             "kind": "object",
-            "count": 134,
+            "count": 135,
             "properties": {
               "rank": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               },
               "total": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               },
               "typeRank": {
                 "kind": "integer",
-                "count": 134
+                "count": 135
               }
             }
           },
           "rank": {
             "kind": "integer",
-            "count": 134
+            "count": 135
           },
           "total": {
             "kind": "integer",
-            "count": 134
+            "count": 135
           },
           "typeRank": {
             "kind": "integer",
-            "count": 134
+            "count": 135
           }
         }
       },
       "links": {
         "kind": "object",
-        "count": 134,
+        "count": 135,
         "properties": {
           "self": {
             "kind": "string",
-            "count": 134,
+            "count": 135,
             "formats": [
               "uri"
             ]
           },
           "versions": {
             "kind": "string",
-            "count": 134,
+            "count": 135,
             "formats": [
               "uri"
             ]
@@ -225,7 +225,7 @@
     }
   },
   "fieldCount": 23,
-  "samples": 134,
+  "samples": 135,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:38.000Z",
   "weather": {
@@ -239,12 +239,12 @@
       "checks": 4,
       "ok": 4,
       "uptime": 1,
-      "p50": 247,
+      "p50": 248,
       "p95": 500
     },
     "d7": {
-      "checks": 15,
-      "ok": 15,
+      "checks": 16,
+      "ok": 16,
       "uptime": 1,
       "p50": 232,
       "p95": 790
@@ -253,7 +253,7 @@
       "checks": 67,
       "ok": 67,
       "uptime": 1,
-      "p50": 256,
+      "p50": 263,
       "p95": 769
     }
   }
