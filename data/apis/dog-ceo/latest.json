@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://dog.ceo/dog-api/documentation/",
   "description": "A random dog photo URL, the friendliest envelope on the web.",
-  "checkedAt": "2026-12-18T21:57:18.000Z",
+  "checkedAt": "2026-12-19T05:07:47.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 382,
-  "sizeBytes": 91,
+  "latencyMs": 564,
+  "sizeBytes": 99,
   "contentType": "application/json",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -30,18 +30,18 @@
   },
   "shape": {
     "kind": "object",
-    "count": 135,
+    "count": 136,
     "properties": {
       "message": {
         "kind": "string",
-        "count": 135,
+        "count": 136,
         "formats": [
           "uri"
         ]
       },
       "status": {
         "kind": "string",
-        "count": 135,
+        "count": 136,
         "formats": [
           "plain"
         ]
@@ -49,7 +49,7 @@
     }
   },
   "fieldCount": 2,
-  "samples": 135,
+  "samples": 136,
   "firstSeenAt": "2026-10-22T21:45:37.000Z",
   "contractSince": "2026-10-22T22:15:40.000Z",
   "weather": {
@@ -64,14 +64,14 @@
       "ok": 4,
       "uptime": 1,
       "p50": 363,
-      "p95": 415
+      "p95": 564
     },
     "d7": {
       "checks": 16,
       "ok": 16,
       "uptime": 1,
       "p50": 331,
-      "p95": 456
+      "p95": 564
     },
     "d30": {
       "checks": 67,
