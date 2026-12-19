@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://docs.docker.com/reference/api/hub/latest/",
   "description": "The official node image repository.",
-  "checkedAt": "2026-12-19T21:15:20.000Z",
+  "checkedAt": "2026-12-19T23:53:15.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 76,
+  "latencyMs": 170,
   "sizeBytes": 13304,
   "contentType": "application/json",
   "error": null,
@@ -143,31 +143,31 @@
   },
   "shape": {
     "kind": "object",
-    "count": 139,
+    "count": 140,
     "properties": {
       "affiliation": {
         "kind": "null",
-        "count": 139
+        "count": 140
       },
       "categories": {
         "kind": "array",
-        "count": 139,
+        "count": 140,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "object",
-          "count": 139,
+          "count": 140,
           "properties": {
             "name": {
               "kind": "string",
-              "count": 139,
+              "count": 140,
               "formats": [
                 "plain"
               ]
             },
             "slug": {
               "kind": "string",
-              "count": 139,
+              "count": 140,
               "formats": [
                 "plain"
               ]
@@ -177,16 +177,16 @@
       },
       "collaborator_count": {
         "kind": "integer",
-        "count": 139
+        "count": 140
       },
       "content_types": {
         "kind": "array",
-        "count": 139,
+        "count": 140,
         "minItems": 2,
         "maxItems": 2,
         "items": {
           "kind": "string",
-          "count": 278,
+          "count": 280,
           "formats": [
             "plain"
           ]
@@ -194,52 +194,52 @@
       },
       "date_registered": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "date-time"
         ]
       },
       "description": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "full_description": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "has_starred": {
         "kind": "boolean",
-        "count": 139
+        "count": 140
       },
       "hub_user": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "immutable_tags_settings": {
         "kind": "object",
-        "count": 139,
+        "count": 140,
         "properties": {
           "enabled": {
             "kind": "boolean",
-            "count": 139
+            "count": 140
           },
           "rules": {
             "kind": "array",
-            "count": 139,
+            "count": 140,
             "minItems": 1,
             "maxItems": 1,
             "items": {
               "kind": "string",
-              "count": 139,
+              "count": 140,
               "formats": [
                 "plain"
               ]
@@ -249,34 +249,34 @@
       },
       "is_automated": {
         "kind": "boolean",
-        "count": 139
+        "count": 140
       },
       "is_private": {
         "kind": "boolean",
-        "count": 139
+        "count": 140
       },
       "last_modified": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "date-time"
         ]
       },
       "last_updated": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "date-time"
         ]
       },
       "media_types": {
         "kind": "array",
-        "count": 139,
+        "count": 140,
         "minItems": 5,
         "maxItems": 5,
         "items": {
           "kind": "string",
-          "count": 695,
+          "count": 700,
           "formats": [
             "plain"
           ]
@@ -284,73 +284,73 @@
       },
       "name": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "namespace": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "permissions": {
         "kind": "object",
-        "count": 139,
+        "count": 140,
         "properties": {
           "admin": {
             "kind": "boolean",
-            "count": 139
+            "count": 140
           },
           "read": {
             "kind": "boolean",
-            "count": 139
+            "count": 140
           },
           "write": {
             "kind": "boolean",
-            "count": 139
+            "count": 140
           }
         }
       },
       "pull_count": {
         "kind": "integer",
-        "count": 139
+        "count": 140
       },
       "repository_type": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "source": {
         "kind": "null",
-        "count": 139
+        "count": 140
       },
       "star_count": {
         "kind": "integer",
-        "count": 139
+        "count": 140
       },
       "status": {
         "kind": "integer",
-        "count": 139
+        "count": 140
       },
       "status_description": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
       },
       "storage_size": {
         "kind": "integer",
-        "count": 139
+        "count": 140
       },
       "user": {
         "kind": "string",
-        "count": 139,
+        "count": 140,
         "formats": [
           "plain"
         ]
@@ -358,7 +358,7 @@
     }
   },
   "fieldCount": 33,
-  "samples": 139,
+  "samples": 140,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:37.000Z",
   "weather": {
@@ -372,21 +372,21 @@
       "checks": 5,
       "ok": 5,
       "uptime": 1,
-      "p50": 158,
+      "p50": 167,
       "p95": 204
     },
     "d7": {
-      "checks": 18,
-      "ok": 18,
+      "checks": 19,
+      "ok": 19,
       "uptime": 1,
-      "p50": 148,
+      "p50": 158,
       "p95": 213
     },
     "d30": {
-      "checks": 68,
-      "ok": 68,
+      "checks": 69,
+      "ok": 69,
       "uptime": 1,
-      "p50": 151,
+      "p50": 152,
       "p95": 213
     }
   }
