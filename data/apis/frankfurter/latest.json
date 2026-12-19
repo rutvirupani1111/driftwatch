@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://frankfurter.dev/",
   "description": "ECB reference rates for USD against INR, EUR and GBP.",
-  "checkedAt": "2026-12-19T17:01:16.000Z",
+  "checkedAt": "2026-12-19T21:15:20.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 308,
+  "latencyMs": 39,
   "sizeBytes": 97,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -47,43 +47,43 @@
   },
   "shape": {
     "kind": "object",
-    "count": 136,
+    "count": 137,
     "properties": {
       "amount": {
         "kind": "integer",
-        "count": 136
+        "count": 137
       },
       "base": {
         "kind": "string",
-        "count": 136,
+        "count": 137,
         "formats": [
           "plain"
         ]
       },
       "date": {
         "kind": "string",
-        "count": 136,
+        "count": 137,
         "formats": [
           "date"
         ]
       },
       "rates": {
         "kind": "object",
-        "count": 136,
+        "count": 137,
         "properties": {
           "EUR": {
             "kind": "number",
-            "count": 136,
+            "count": 137,
             "integral": 0
           },
           "GBP": {
             "kind": "number",
-            "count": 136,
+            "count": 137,
             "integral": 0
           },
           "INR": {
             "kind": "number",
-            "count": 136,
+            "count": 137,
             "integral": 9
           }
         }
@@ -91,7 +91,7 @@
     }
   },
   "fieldCount": 7,
-  "samples": 136,
+  "samples": 137,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -109,9 +109,9 @@
       "p95": 308
     },
     "d7": {
-      "checks": 17,
-      "ok": 16,
-      "uptime": 0.9411764705882353,
+      "checks": 18,
+      "ok": 17,
+      "uptime": 0.9444444444444444,
       "p50": 275,
       "p95": 9403
     },
