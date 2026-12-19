@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://github.com/HackerNews/API",
   "description": "The canonical example item from the official Firebase API.",
-  "checkedAt": "2026-12-19T12:00:05.000Z",
+  "checkedAt": "2026-12-19T17:01:16.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 117,
+  "latencyMs": 169,
   "sizeBytes": 375,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -54,58 +54,58 @@
   },
   "shape": {
     "kind": "object",
-    "count": 137,
+    "count": 138,
     "properties": {
       "by": {
         "kind": "string",
-        "count": 137,
+        "count": 138,
         "formats": [
           "plain"
         ]
       },
       "descendants": {
         "kind": "integer",
-        "count": 137
+        "count": 138
       },
       "id": {
         "kind": "integer",
-        "count": 137
+        "count": 138
       },
       "kids": {
         "kind": "array",
-        "count": 137,
+        "count": 138,
         "minItems": 33,
         "maxItems": 33,
         "items": {
           "kind": "integer",
-          "count": 4521
+          "count": 4554
         }
       },
       "score": {
         "kind": "integer",
-        "count": 137
+        "count": 138
       },
       "time": {
         "kind": "integer",
-        "count": 137
+        "count": 138
       },
       "title": {
         "kind": "string",
-        "count": 137,
+        "count": 138,
         "formats": [
           "plain"
         ]
       },
       "type": {
         "kind": "string",
-        "count": 137,
+        "count": 138,
         "formats": [
           "plain"
         ]
       },
       "url": {
         "kind": "string",
-        "count": 137,
+        "count": 138,
         "formats": [
           "uri"
         ]
@@ -113,7 +113,7 @@
     }
   },
   "fieldCount": 9,
-  "samples": 137,
+  "samples": 138,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-22T22:15:38.000Z",
   "weather": {
@@ -124,22 +124,22 @@
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
+      "checks": 5,
+      "ok": 5,
       "uptime": 1,
-      "p50": 117,
+      "p50": 169,
       "p95": 203
     },
     "d7": {
       "checks": 17,
       "ok": 17,
       "uptime": 1,
-      "p50": 150,
+      "p50": 153,
       "p95": 895
     },
     "d30": {
-      "checks": 67,
-      "ok": 67,
+      "checks": 68,
+      "ok": 68,
       "uptime": 1,
       "p50": 153,
       "p95": 325
