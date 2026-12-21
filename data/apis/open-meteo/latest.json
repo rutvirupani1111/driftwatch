@@ -7,13 +7,16 @@
   "method": "GET",
   "docs": "https://open-meteo.com/en/docs",
   "description": "Today's forecast for Mumbai. A real weather API, watched for weather.",
-  "checkedAt": "2026-12-21T15:12:52.000Z",
-  "ok": true,
-  "status": 200,
-  "latencyMs": 71,
-  "sizeBytes": 1155,
+  "checkedAt": "2026-12-21T22:38:16.000Z",
+  "ok": false,
+  "status": 429,
+  "latencyMs": 29,
+  "sizeBytes": 86,
   "contentType": "application/json; charset=utf-8",
-  "error": null,
+  "error": {
+    "code": "http_429",
+    "message": "HTTP 429 Too Many Requests"
+  },
   "engine": "api-drift/shape@1",
   "fingerprint": "a6b030fd07eb9f5a",
   "contract": {
@@ -299,32 +302,31 @@
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-29T05:45:42.000Z",
   "weather": {
-    "condition": "sunny",
-    "headline": "Clear skies",
-    "reason": "Contract unchanged and responding normally.",
-    "since": "2026-10-22T21:45:35.000Z"
+    "condition": "fog",
+    "headline": "Fog",
+    "reason": "HTTP 429 Too Many Requests."
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
-      "uptime": 1,
-      "p50": 75,
-      "p95": 163
+      "checks": 3,
+      "ok": 2,
+      "uptime": 0.6666666666666666,
+      "p50": 71,
+      "p95": 128
     },
     "d7": {
-      "checks": 22,
+      "checks": 23,
       "ok": 22,
-      "uptime": 1,
+      "uptime": 0.9565217391304348,
       "p50": 78,
       "p95": 230
     },
     "d30": {
       "checks": 70,
-      "ok": 67,
-      "uptime": 0.9571428571428572,
+      "ok": 66,
+      "uptime": 0.9428571428571428,
       "p50": 90,
-      "p95": 245
+      "p95": 230
     }
   }
 }
