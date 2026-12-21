@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://date.nager.at/Api",
   "description": "Upcoming UK public holidays. Nager.Date has no data for India (it answers 204), so the UK stands in.",
-  "checkedAt": "2026-12-18T00:31:56.000Z",
+  "checkedAt": "2026-12-21T22:38:16.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 178,
+  "latencyMs": 100,
   "sizeBytes": 2448,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -61,28 +61,28 @@
   },
   "shape": {
     "kind": "array",
-    "count": 132,
+    "count": 147,
     "minItems": 13,
     "maxItems": 14,
     "items": {
       "kind": "object",
-      "count": 1718,
+      "count": 1913,
       "properties": {
         "counties": {
           "kind": "union",
           "variants": [
             {
               "kind": "null",
-              "count": 660
+              "count": 735
             },
             {
               "kind": "array",
-              "count": 1058,
+              "count": 1178,
               "minItems": 1,
               "maxItems": 4,
               "items": {
                 "kind": "string",
-                "count": 1982,
+                "count": 2207,
                 "formats": [
                   "plain"
                 ]
@@ -92,52 +92,52 @@
         },
         "countryCode": {
           "kind": "string",
-          "count": 1718,
+          "count": 1913,
           "formats": [
             "plain"
           ]
         },
         "date": {
           "kind": "string",
-          "count": 1718,
+          "count": 1913,
           "formats": [
             "date"
           ]
         },
         "fixed": {
           "kind": "boolean",
-          "count": 1718
+          "count": 1913
         },
         "global": {
           "kind": "boolean",
-          "count": 1718
+          "count": 1913
         },
         "launchYear": {
           "kind": "null",
-          "count": 1718
+          "count": 1913
         },
         "localName": {
           "kind": "string",
-          "count": 1718,
+          "count": 1913,
           "formats": [
             "plain"
           ]
         },
         "name": {
           "kind": "string",
-          "count": 1718,
+          "count": 1913,
           "formats": [
             "plain"
           ]
         },
         "types": {
           "kind": "array",
-          "count": 1718,
+          "count": 1913,
           "minItems": 1,
           "maxItems": 1,
           "items": {
             "kind": "string",
-            "count": 1718,
+            "count": 1913,
             "formats": [
               "plain"
             ]
@@ -147,7 +147,7 @@
     }
   },
   "fieldCount": 9,
-  "samples": 132,
+  "samples": 147,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:40.000Z",
   "weather": {
@@ -158,25 +158,25 @@
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
+      "checks": 3,
+      "ok": 3,
       "uptime": 1,
-      "p50": 174,
-      "p95": 194
+      "p50": 156,
+      "p95": 226
     },
     "d7": {
-      "checks": 14,
-      "ok": 14,
+      "checks": 23,
+      "ok": 23,
       "uptime": 1,
-      "p50": 134,
-      "p95": 589
+      "p50": 156,
+      "p95": 330
     },
     "d30": {
-      "checks": 67,
-      "ok": 67,
+      "checks": 70,
+      "ok": 70,
       "uptime": 1,
-      "p50": 174,
-      "p95": 442
+      "p50": 159,
+      "p95": 439
     }
   }
 }
