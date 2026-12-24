@@ -7,15 +7,13 @@
   "method": "GET",
   "docs": "https://openlibrary.org/dev/docs/api/books",
   "description": "The work record for Fantastic Mr Fox.",
-  "checkedAt": "2026-12-24T10:17:53.000Z",
-  "ok": false,
-  "status": 0,
-  "latencyMs": 15001,
-  "sizeBytes": 0,
-  "error": {
-    "code": "timeout",
-    "message": "Timed out after 15 s"
-  },
+  "checkedAt": "2026-12-24T18:42:55.000Z",
+  "ok": true,
+  "status": 200,
+  "latencyMs": 177,
+  "sizeBytes": 2705,
+  "contentType": "application/json",
+  "error": null,
   "engine": "api-drift/shape@1",
   "fingerprint": "c5122811b61cb2af",
   "contract": {
@@ -147,24 +145,24 @@
   },
   "shape": {
     "kind": "object",
-    "count": 150,
+    "count": 151,
     "properties": {
       "authors": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "object",
-          "count": 150,
+          "count": 151,
           "properties": {
             "author": {
               "kind": "object",
-              "count": 150,
+              "count": 151,
               "properties": {
                 "key": {
                   "kind": "string",
-                  "count": 150,
+                  "count": 151,
                   "formats": [
                     "plain"
                   ]
@@ -173,11 +171,11 @@
             },
             "type": {
               "kind": "object",
-              "count": 150,
+              "count": 151,
               "properties": {
                 "key": {
                   "kind": "string",
-                  "count": 150,
+                  "count": 151,
                   "formats": [
                     "plain"
                   ]
@@ -189,29 +187,29 @@
       },
       "covers": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 36,
         "maxItems": 36,
         "items": {
           "kind": "integer",
-          "count": 5400,
+          "count": 5436,
           "negative": true
         }
       },
       "created": {
         "kind": "object",
-        "count": 150,
+        "count": 151,
         "properties": {
           "type": {
             "kind": "string",
-            "count": 150,
+            "count": 151,
             "formats": [
               "plain"
             ]
           },
           "value": {
             "kind": "string",
-            "count": 150,
+            "count": 151,
             "formats": [
               "date-time"
             ]
@@ -220,19 +218,19 @@
       },
       "description": {
         "kind": "string",
-        "count": 150,
+        "count": 151,
         "formats": [
           "plain"
         ]
       },
       "genres": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "string",
-          "count": 150,
+          "count": 151,
           "formats": [
             "plain"
           ]
@@ -240,25 +238,25 @@
       },
       "key": {
         "kind": "string",
-        "count": 150,
+        "count": 151,
         "formats": [
           "plain"
         ]
       },
       "last_modified": {
         "kind": "object",
-        "count": 150,
+        "count": 151,
         "properties": {
           "type": {
             "kind": "string",
-            "count": 150,
+            "count": 151,
             "formats": [
               "plain"
             ]
           },
           "value": {
             "kind": "string",
-            "count": 150,
+            "count": 151,
             "formats": [
               "date-time"
             ]
@@ -267,20 +265,20 @@
       },
       "latest_revision": {
         "kind": "integer",
-        "count": 150
+        "count": 151
       },
       "literary_forms": {
         "kind": "array",
-        "count": 87,
+        "count": 88,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "object",
-          "count": 87,
+          "count": 88,
           "properties": {
             "key": {
               "kind": "string",
-              "count": 87,
+              "count": 88,
               "formats": [
                 "plain"
               ]
@@ -290,23 +288,23 @@
       },
       "location": {
         "kind": "string",
-        "count": 150,
+        "count": 151,
         "formats": [
           "plain"
         ]
       },
       "revision": {
         "kind": "integer",
-        "count": 150
+        "count": 151
       },
       "subject_people": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 4,
         "maxItems": 4,
         "items": {
           "kind": "string",
-          "count": 600,
+          "count": 604,
           "formats": [
             "plain"
           ]
@@ -314,12 +312,12 @@
       },
       "subject_places": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "string",
-          "count": 150,
+          "count": 151,
           "formats": [
             "plain"
           ]
@@ -327,12 +325,12 @@
       },
       "subject_times": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "string",
-          "count": 150,
+          "count": 151,
           "formats": [
             "plain"
           ]
@@ -340,12 +338,12 @@
       },
       "subjects": {
         "kind": "array",
-        "count": 150,
+        "count": 151,
         "minItems": 31,
         "maxItems": 31,
         "items": {
           "kind": "string",
-          "count": 4650,
+          "count": 4681,
           "formats": [
             "plain"
           ]
@@ -353,18 +351,18 @@
       },
       "title": {
         "kind": "string",
-        "count": 150,
+        "count": 151,
         "formats": [
           "plain"
         ]
       },
       "type": {
         "kind": "object",
-        "count": 150,
+        "count": 151,
         "properties": {
           "key": {
             "kind": "string",
-            "count": 150,
+            "count": 151,
             "formats": [
               "plain"
             ]
@@ -374,7 +372,7 @@
     }
   },
   "fieldCount": 27,
-  "samples": 150,
+  "samples": 151,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-11-18T00:56:32.000Z",
   "lastChange": {
@@ -384,30 +382,31 @@
     "summary": "$.literary_forms: new field (object[]) (1 info)"
   },
   "weather": {
-    "condition": "fog",
-    "headline": "Fog",
-    "reason": "Timed out after 15 s."
+    "condition": "sunny",
+    "headline": "Clear skies",
+    "reason": "Contract unchanged and responding normally.",
+    "since": "2026-11-18T00:56:32.000Z"
   },
   "stats": {
     "d1": {
       "checks": 4,
       "ok": 3,
       "uptime": 0.75,
-      "p50": 198,
-      "p95": 305
+      "p50": 177,
+      "p95": 198
     },
     "d7": {
       "checks": 26,
       "ok": 25,
       "uptime": 0.9615384615384616,
-      "p50": 273,
+      "p50": 271,
       "p95": 1960
     },
     "d30": {
       "checks": 72,
       "ok": 69,
       "uptime": 0.9583333333333334,
-      "p50": 305,
+      "p50": 304,
       "p95": 2992
     }
   }
