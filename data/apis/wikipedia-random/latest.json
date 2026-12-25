@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://en.wikipedia.org/api/rest_v1/",
   "description": "A different article on every call, so optional fields (coordinates, thumbnails) come and go: the learned contract has to cope.",
-  "checkedAt": "2026-12-25T01:18:34.000Z",
+  "checkedAt": "2026-12-25T10:27:23.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 292,
-  "sizeBytes": 2498,
+  "latencyMs": 375,
+  "sizeBytes": 1904,
   "contentType": "application/json; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/Summary/1.5.0\"",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -183,40 +183,40 @@
   },
   "shape": {
     "kind": "object",
-    "count": 157,
+    "count": 158,
     "properties": {
       "content_urls": {
         "kind": "object",
-        "count": 157,
+        "count": 158,
         "properties": {
           "desktop": {
             "kind": "object",
-            "count": 157,
+            "count": 158,
             "properties": {
               "edit": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
               },
               "page": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
               },
               "revisions": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
               },
               "talk": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
@@ -225,32 +225,32 @@
           },
           "mobile": {
             "kind": "object",
-            "count": 157,
+            "count": 158,
             "properties": {
               "edit": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
               },
               "page": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
               },
               "revisions": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
               },
               "talk": {
                 "kind": "string",
-                "count": 157,
+                "count": 158,
                 "formats": [
                   "uri"
                 ]
@@ -279,64 +279,64 @@
       },
       "description": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "description_source": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "dir": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "displaytitle": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "extract": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "extract_html": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "lang": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "namespace": {
         "kind": "object",
-        "count": 157,
+        "count": 158,
         "properties": {
           "id": {
             "kind": "integer",
-            "count": 157
+            "count": 158
           },
           "text": {
             "kind": "string",
-            "count": 157,
+            "count": 158,
             "formats": [
               "empty"
             ]
@@ -345,99 +345,99 @@
       },
       "originalimage": {
         "kind": "object",
-        "count": 157,
+        "count": 158,
         "properties": {
           "height": {
             "kind": "integer",
-            "count": 157
+            "count": 158
           },
           "source": {
             "kind": "string",
-            "count": 157,
+            "count": 158,
             "formats": [
               "uri"
             ]
           },
           "width": {
             "kind": "integer",
-            "count": 157
+            "count": 158
           }
         }
       },
       "pageid": {
         "kind": "integer",
-        "count": 157
+        "count": 158
       },
       "revision": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "numeric-string"
         ]
       },
       "thumbnail": {
         "kind": "object",
-        "count": 157,
+        "count": 158,
         "properties": {
           "height": {
             "kind": "integer",
-            "count": 157
+            "count": 158
           },
           "source": {
             "kind": "string",
-            "count": 157,
+            "count": 158,
             "formats": [
               "uri"
             ]
           },
           "width": {
             "kind": "integer",
-            "count": 157
+            "count": 158
           }
         }
       },
       "tid": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "uuid"
         ]
       },
       "timestamp": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "date-time"
         ]
       },
       "title": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "titles": {
         "kind": "object",
-        "count": 157,
+        "count": 158,
         "properties": {
           "canonical": {
             "kind": "string",
-            "count": 157,
+            "count": 158,
             "formats": [
               "plain"
             ]
           },
           "display": {
             "kind": "string",
-            "count": 157,
+            "count": 158,
             "formats": [
               "plain"
             ]
           },
           "normalized": {
             "kind": "string",
-            "count": 157,
+            "count": 158,
             "formats": [
               "plain"
             ]
@@ -446,14 +446,14 @@
       },
       "type": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
       },
       "wikibase_item": {
         "kind": "string",
-        "count": 157,
+        "count": 158,
         "formats": [
           "plain"
         ]
@@ -461,7 +461,7 @@
     }
   },
   "fieldCount": 43,
-  "samples": 157,
+  "samples": 158,
   "firstSeenAt": "2026-10-22T21:50:47.000Z",
   "contractSince": "2026-10-29T12:58:25.000Z",
   "lastChange": {
@@ -478,24 +478,24 @@
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
+      "checks": 3,
+      "ok": 3,
       "uptime": 1,
-      "p50": 292,
-      "p95": 1719
+      "p50": 324,
+      "p95": 375
     },
     "d7": {
       "checks": 25,
       "ok": 25,
       "uptime": 1,
-      "p50": 323,
+      "p50": 324,
       "p95": 1719
     },
     "d30": {
       "checks": 72,
       "ok": 72,
       "uptime": 1,
-      "p50": 252,
+      "p50": 264,
       "p95": 1377
     }
   }
