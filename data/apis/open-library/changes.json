@@ -28,5 +28,68 @@
         }
       }
     ]
+  },
+  {
+    "id": "open-library@2026-12-25T01:18:34.000Z",
+    "apiId": "open-library",
+    "apiName": "Open Library: work",
+    "at": "2026-12-25T01:18:34.000Z",
+    "severity": "breaking",
+    "summary": "$.genres[]: was a string, now an object; +1 more (1 breaking, 1 info)",
+    "fingerprintBefore": "c5122811b61cb2af",
+    "fingerprintAfter": "9e06a86d29e4724f",
+    "changes": [
+      {
+        "path": "$.genres[]",
+        "kind": "type-changed",
+        "severity": "breaking",
+        "message": "was a string, now an object",
+        "before": "string",
+        "after": "object",
+        "beforeNode": {
+          "type": "string"
+        },
+        "afterNode": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      {
+        "path": "$.identifiers",
+        "kind": "added",
+        "severity": "info",
+        "message": "new field (object)",
+        "after": "object",
+        "afterNode": {
+          "type": "object",
+          "properties": {
+            "goodreads": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "numeric-string"
+              }
+            },
+            "librarything": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "numeric-string"
+              }
+            },
+            "wikidata": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    ]
   }
 ]
