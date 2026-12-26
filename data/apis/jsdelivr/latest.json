@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://www.jsdelivr.com/docs/data.jsdelivr.com",
   "description": "Monthly CDN hits and bandwidth for react. Daily keys are collapsed into a <date> map.",
-  "checkedAt": "2026-12-25T18:42:11.000Z",
+  "checkedAt": "2026-12-26T01:09:27.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 232,
+  "latencyMs": 543,
   "sizeBytes": 2183,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -108,114 +108,114 @@
   },
   "shape": {
     "kind": "object",
-    "count": 159,
+    "count": 160,
     "properties": {
       "bandwidth": {
         "kind": "object",
-        "count": 159,
+        "count": 160,
         "properties": {
           "dates": {
             "kind": "object",
-            "count": 159,
+            "count": 160,
             "properties": {
               "<date>": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               }
             }
           },
           "prev": {
             "kind": "object",
-            "count": 159,
+            "count": 160,
             "properties": {
               "rank": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               },
               "total": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               },
               "typeRank": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               }
             }
           },
           "rank": {
             "kind": "integer",
-            "count": 159
+            "count": 160
           },
           "total": {
             "kind": "integer",
-            "count": 159
+            "count": 160
           },
           "typeRank": {
             "kind": "integer",
-            "count": 159
+            "count": 160
           }
         }
       },
       "hits": {
         "kind": "object",
-        "count": 159,
+        "count": 160,
         "properties": {
           "dates": {
             "kind": "object",
-            "count": 159,
+            "count": 160,
             "properties": {
               "<date>": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               }
             }
           },
           "prev": {
             "kind": "object",
-            "count": 159,
+            "count": 160,
             "properties": {
               "rank": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               },
               "total": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               },
               "typeRank": {
                 "kind": "integer",
-                "count": 159
+                "count": 160
               }
             }
           },
           "rank": {
             "kind": "integer",
-            "count": 159
+            "count": 160
           },
           "total": {
             "kind": "integer",
-            "count": 159
+            "count": 160
           },
           "typeRank": {
             "kind": "integer",
-            "count": 159
+            "count": 160
           }
         }
       },
       "links": {
         "kind": "object",
-        "count": 159,
+        "count": 160,
         "properties": {
           "self": {
             "kind": "string",
-            "count": 159,
+            "count": 160,
             "formats": [
               "uri"
             ]
           },
           "versions": {
             "kind": "string",
-            "count": 159,
+            "count": 160,
             "formats": [
               "uri"
             ]
@@ -225,7 +225,7 @@
     }
   },
   "fieldCount": 23,
-  "samples": 159,
+  "samples": 160,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:38.000Z",
   "weather": {
