@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://docs.github.com/en/rest/repos/repos#get-a-repository",
   "description": "Repository metadata for react/react. Uses the workflow token when available.",
-  "checkedAt": "2026-12-26T09:54:40.000Z",
+  "checkedAt": "2026-12-26T17:39:32.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 507,
+  "latencyMs": 422,
   "sizeBytes": 6031,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -515,339 +515,339 @@
   },
   "shape": {
     "kind": "object",
-    "count": 161,
+    "count": 162,
     "properties": {
       "allow_forking": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "archive_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "archived": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "assignees_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "blobs_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "branches_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "clone_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "collaborators_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "comments_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "commits_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "compare_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "contents_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "contributors_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "created_at": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "date-time"
         ]
       },
       "custom_properties": {
         "kind": "object",
-        "count": 161,
+        "count": 162,
         "properties": {}
       },
       "default_branch": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "deployments_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "description": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "disabled": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "downloads_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "events_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "fork": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "forks": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "forks_count": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "forks_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "full_name": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "git_commits_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "git_refs_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "git_tags_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "git_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "has_discussions": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "has_downloads": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "has_issues": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "has_pages": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "has_projects": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "has_pull_requests": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "has_wiki": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "homepage": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "hooks_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "html_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "id": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "is_template": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "issue_comment_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "issue_events_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "issues_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "keys_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "labels_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "language": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "languages_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "license": {
         "kind": "object",
-        "count": 161,
+        "count": 162,
         "properties": {
           "key": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "name": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "node_id": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "spdx_id": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
@@ -856,182 +856,182 @@
       },
       "merges_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "milestones_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "mirror_url": {
         "kind": "null",
-        "count": 161
+        "count": 162
       },
       "name": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "network_count": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "node_id": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "notifications_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "open_issues": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "open_issues_count": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "organization": {
         "kind": "object",
-        "count": 161,
+        "count": 162,
         "properties": {
           "avatar_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "events_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "followers_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "following_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "gists_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "gravatar_id": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "empty"
             ]
           },
           "html_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "id": {
             "kind": "integer",
-            "count": 161
+            "count": 162
           },
           "login": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "node_id": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "organizations_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "received_events_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "repos_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "site_admin": {
             "kind": "boolean",
-            "count": 161
+            "count": 162
           },
           "starred_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "subscriptions_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "type": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "user_view_type": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
@@ -1040,131 +1040,131 @@
       },
       "owner": {
         "kind": "object",
-        "count": 161,
+        "count": 162,
         "properties": {
           "avatar_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "events_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "followers_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "following_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "gists_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "gravatar_id": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "empty"
             ]
           },
           "html_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "id": {
             "kind": "integer",
-            "count": 161
+            "count": 162
           },
           "login": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "node_id": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "organizations_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "received_events_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "repos_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "site_admin": {
             "kind": "boolean",
-            "count": 161
+            "count": 162
           },
           "starred_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "subscriptions_url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "type": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
           },
           "url": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "uri"
             ]
           },
           "user_view_type": {
             "kind": "string",
-            "count": 161,
+            "count": 162,
             "formats": [
               "plain"
             ]
@@ -1173,126 +1173,126 @@
       },
       "permissions": {
         "kind": "object",
-        "count": 159,
+        "count": 160,
         "properties": {
           "admin": {
             "kind": "boolean",
-            "count": 159
+            "count": 160
           },
           "maintain": {
             "kind": "boolean",
-            "count": 159
+            "count": 160
           },
           "pull": {
             "kind": "boolean",
-            "count": 159
+            "count": 160
           },
           "push": {
             "kind": "boolean",
-            "count": 159
+            "count": 160
           },
           "triage": {
             "kind": "boolean",
-            "count": 159
+            "count": 160
           }
         }
       },
       "private": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       },
       "pull_request_creation_policy": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "pulls_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "pushed_at": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "date-time"
         ]
       },
       "releases_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "size": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "ssh_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "stargazers_count": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "stargazers_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "statuses_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "subscribers_count": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "subscribers_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "subscription_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "svn_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "tags_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "teams_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
@@ -1306,7 +1306,7 @@
           },
           {
             "kind": "string",
-            "count": 159,
+            "count": 160,
             "formats": [
               "empty"
             ]
@@ -1315,12 +1315,12 @@
       },
       "topics": {
         "kind": "array",
-        "count": 161,
+        "count": 162,
         "minItems": 6,
         "maxItems": 6,
         "items": {
           "kind": "string",
-          "count": 966,
+          "count": 972,
           "formats": [
             "plain"
           ]
@@ -1328,48 +1328,48 @@
       },
       "trees_url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "updated_at": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "date-time"
         ]
       },
       "url": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "uri"
         ]
       },
       "visibility": {
         "kind": "string",
-        "count": 161,
+        "count": 162,
         "formats": [
           "plain"
         ]
       },
       "watchers": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "watchers_count": {
         "kind": "integer",
-        "count": 161
+        "count": 162
       },
       "web_commit_signoff_required": {
         "kind": "boolean",
-        "count": 161
+        "count": 162
       }
     }
   },
   "fieldCount": 135,
-  "samples": 161,
+  "samples": 162,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-29T05:45:42.000Z",
   "lastChange": {
@@ -1389,21 +1389,21 @@
       "checks": 4,
       "ok": 4,
       "uptime": 1,
-      "p50": 377,
+      "p50": 389,
       "p95": 507
     },
     "d7": {
-      "checks": 25,
-      "ok": 25,
+      "checks": 24,
+      "ok": 24,
       "uptime": 1,
-      "p50": 385,
+      "p50": 377,
       "p95": 538
     },
     "d30": {
       "checks": 73,
       "ok": 73,
       "uptime": 1,
-      "p50": 382,
+      "p50": 385,
       "p95": 540
     }
   }

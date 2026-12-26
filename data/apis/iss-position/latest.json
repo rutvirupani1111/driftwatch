@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://wheretheiss.at/w/developer",
   "description": "Live position and velocity of the International Space Station.",
-  "checkedAt": "2026-12-26T09:54:41.000Z",
+  "checkedAt": "2026-12-26T17:39:33.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 1248,
-  "sizeBytes": 313,
+  "latencyMs": 2094,
+  "sizeBytes": 312,
   "contentType": "application/json",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -62,76 +62,76 @@
   },
   "shape": {
     "kind": "object",
-    "count": 158,
+    "count": 159,
     "properties": {
       "altitude": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0
       },
       "daynum": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0
       },
       "footprint": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0
       },
       "id": {
         "kind": "integer",
-        "count": 158
+        "count": 159
       },
       "latitude": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0,
         "negative": true
       },
       "longitude": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0,
         "negative": true
       },
       "name": {
         "kind": "string",
-        "count": 158,
+        "count": 159,
         "formats": [
           "plain"
         ]
       },
       "solar_lat": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0,
         "negative": true
       },
       "solar_lon": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0
       },
       "timestamp": {
         "kind": "integer",
-        "count": 158
+        "count": 159
       },
       "units": {
         "kind": "string",
-        "count": 158,
+        "count": 159,
         "formats": [
           "plain"
         ]
       },
       "velocity": {
         "kind": "number",
-        "count": 158,
+        "count": 159,
         "integral": 0
       },
       "visibility": {
         "kind": "string",
-        "count": 158,
+        "count": 159,
         "formats": [
           "plain"
         ]
@@ -139,7 +139,7 @@
     }
   },
   "fieldCount": 13,
-  "samples": 158,
+  "samples": 159,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -153,15 +153,15 @@
       "checks": 4,
       "ok": 4,
       "uptime": 1,
-      "p50": 766,
-      "p95": 1783
+      "p50": 1248,
+      "p95": 2094
     },
     "d7": {
-      "checks": 25,
-      "ok": 25,
+      "checks": 24,
+      "ok": 24,
       "uptime": 1,
       "p50": 672,
-      "p95": 2300
+      "p95": 2094
     },
     "d30": {
       "checks": 73,
