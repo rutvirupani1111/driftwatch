@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://github.com/HackerNews/API",
   "description": "The canonical example item from the official Firebase API.",
-  "checkedAt": "2026-12-27T05:41:36.000Z",
+  "checkedAt": "2026-12-27T13:12:32.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 75,
+  "latencyMs": 208,
   "sizeBytes": 375,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -54,58 +54,58 @@
   },
   "shape": {
     "kind": "object",
-    "count": 164,
+    "count": 165,
     "properties": {
       "by": {
         "kind": "string",
-        "count": 164,
+        "count": 165,
         "formats": [
           "plain"
         ]
       },
       "descendants": {
         "kind": "integer",
-        "count": 164
+        "count": 165
       },
       "id": {
         "kind": "integer",
-        "count": 164
+        "count": 165
       },
       "kids": {
         "kind": "array",
-        "count": 164,
+        "count": 165,
         "minItems": 33,
         "maxItems": 33,
         "items": {
           "kind": "integer",
-          "count": 5412
+          "count": 5445
         }
       },
       "score": {
         "kind": "integer",
-        "count": 164
+        "count": 165
       },
       "time": {
         "kind": "integer",
-        "count": 164
+        "count": 165
       },
       "title": {
         "kind": "string",
-        "count": 164,
+        "count": 165,
         "formats": [
           "plain"
         ]
       },
       "type": {
         "kind": "string",
-        "count": 164,
+        "count": 165,
         "formats": [
           "plain"
         ]
       },
       "url": {
         "kind": "string",
-        "count": 164,
+        "count": 165,
         "formats": [
           "uri"
         ]
@@ -113,7 +113,7 @@
     }
   },
   "fieldCount": 9,
-  "samples": 164,
+  "samples": 165,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-22T22:15:38.000Z",
   "weather": {

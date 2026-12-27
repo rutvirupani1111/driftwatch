@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://frankfurter.dev/",
   "description": "ECB reference rates for USD against INR, EUR and GBP.",
-  "checkedAt": "2026-12-27T05:41:36.000Z",
+  "checkedAt": "2026-12-27T13:12:32.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 67,
+  "latencyMs": 164,
   "sizeBytes": 97,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -47,43 +47,43 @@
   },
   "shape": {
     "kind": "object",
-    "count": 162,
+    "count": 163,
     "properties": {
       "amount": {
         "kind": "integer",
-        "count": 162
+        "count": 163
       },
       "base": {
         "kind": "string",
-        "count": 162,
+        "count": 163,
         "formats": [
           "plain"
         ]
       },
       "date": {
         "kind": "string",
-        "count": 162,
+        "count": 163,
         "formats": [
           "date"
         ]
       },
       "rates": {
         "kind": "object",
-        "count": 162,
+        "count": 163,
         "properties": {
           "EUR": {
             "kind": "number",
-            "count": 162,
+            "count": 163,
             "integral": 0
           },
           "GBP": {
             "kind": "number",
-            "count": 162,
+            "count": 163,
             "integral": 0
           },
           "INR": {
             "kind": "number",
-            "count": 162,
+            "count": 163,
             "integral": 9
           }
         }
@@ -91,7 +91,7 @@
     }
   },
   "fieldCount": 7,
-  "samples": 162,
+  "samples": 163,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -106,20 +106,20 @@
       "ok": 4,
       "uptime": 1,
       "p50": 69,
-      "p95": 86
+      "p95": 164
     },
     "d7": {
       "checks": 23,
       "ok": 23,
       "uptime": 1,
-      "p50": 83,
+      "p50": 86,
       "p95": 293
     },
     "d30": {
       "checks": 74,
       "ok": 73,
       "uptime": 0.9864864864864865,
-      "p50": 228,
+      "p50": 218,
       "p95": 661
     }
   }
