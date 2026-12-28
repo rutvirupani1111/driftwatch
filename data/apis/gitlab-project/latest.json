@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://docs.gitlab.com/api/projects/#get-a-single-project",
   "description": "Public project metadata for gitlab-org/gitlab.",
-  "checkedAt": "2026-12-27T19:44:15.000Z",
+  "checkedAt": "2026-12-28T01:03:22.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 226,
+  "latencyMs": 167,
   "sizeBytes": 1246,
   "contentType": "application/json",
   "error": null,
@@ -122,122 +122,122 @@
   },
   "shape": {
     "kind": "object",
-    "count": 166,
+    "count": 167,
     "properties": {
       "avatar_url": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "uri"
         ]
       },
       "created_at": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "date-time"
         ]
       },
       "default_branch": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "description": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "forks_count": {
         "kind": "integer",
-        "count": 166
+        "count": 167
       },
       "http_url_to_repo": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "uri"
         ]
       },
       "id": {
         "kind": "integer",
-        "count": 166
+        "count": 167
       },
       "last_activity_at": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "date-time"
         ]
       },
       "name": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "name_with_namespace": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "namespace": {
         "kind": "object",
-        "count": 166,
+        "count": 167,
         "properties": {
           "avatar_url": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "full_path": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "id": {
             "kind": "integer",
-            "count": 166
+            "count": 167
           },
           "kind": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "name": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "parent_id": {
             "kind": "null",
-            "count": 166
+            "count": 167
           },
           "path": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "web_url": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "uri"
             ]
@@ -246,44 +246,44 @@
       },
       "path": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "path_with_namespace": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "readme_url": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "uri"
         ]
       },
       "ssh_url_to_repo": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "star_count": {
         "kind": "integer",
-        "count": 166
+        "count": 167
       },
       "tag_list": {
         "kind": "array",
-        "count": 166,
+        "count": 167,
         "minItems": 4,
         "maxItems": 4,
         "items": {
           "kind": "string",
-          "count": 664,
+          "count": 668,
           "formats": [
             "plain"
           ]
@@ -291,12 +291,12 @@
       },
       "topics": {
         "kind": "array",
-        "count": 166,
+        "count": 167,
         "minItems": 4,
         "maxItems": 4,
         "items": {
           "kind": "string",
-          "count": 664,
+          "count": 668,
           "formats": [
             "plain"
           ]
@@ -304,14 +304,14 @@
       },
       "visibility": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "web_url": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "uri"
         ]
@@ -319,7 +319,7 @@
     }
   },
   "fieldCount": 28,
-  "samples": 166,
+  "samples": 167,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:37.000Z",
   "weather": {
@@ -333,8 +333,8 @@
       "checks": 4,
       "ok": 4,
       "uptime": 1,
-      "p50": 201,
-      "p95": 252
+      "p50": 172,
+      "p95": 226
     },
     "d7": {
       "checks": 23,
