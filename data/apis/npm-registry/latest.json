@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
   "description": "The packument of the latest react release.",
-  "checkedAt": "2026-12-28T11:25:30.000Z",
+  "checkedAt": "2026-12-28T22:25:00.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 32,
+  "latencyMs": 53,
   "sizeBytes": 2150,
   "contentType": "application/json",
   "error": null,
@@ -259,40 +259,40 @@
   },
   "shape": {
     "kind": "object",
-    "count": 168,
+    "count": 169,
     "properties": {
       "_hasShrinkwrap": {
         "kind": "boolean",
-        "count": 168
+        "count": 169
       },
       "_id": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "plain"
         ]
       },
       "_nodeVersion": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "semver"
         ]
       },
       "_npmOperationalInternal": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           "host": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "uri"
             ]
           },
           "tmp": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
@@ -301,36 +301,36 @@
       },
       "_npmUser": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           "email": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "email"
             ]
           },
           "name": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
           },
           "trustedPublisher": {
             "kind": "object",
-            "count": 168,
+            "count": 169,
             "properties": {
               "id": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
               },
               "oidcConfigId": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "uuid"
                 ]
@@ -341,18 +341,18 @@
       },
       "_npmVersion": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "semver"
         ]
       },
       "bugs": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           "url": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "uri"
             ]
@@ -361,31 +361,31 @@
       },
       "description": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "plain"
         ]
       },
       "directories": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {}
       },
       "dist": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           "attestations": {
             "kind": "object",
-            "count": 168,
+            "count": 169,
             "properties": {
               "provenance": {
                 "kind": "object",
-                "count": 168,
+                "count": 169,
                 "properties": {
                   "predicateType": {
                     "kind": "string",
-                    "count": 168,
+                    "count": 169,
                     "formats": [
                       "uri"
                     ]
@@ -394,7 +394,7 @@
               },
               "url": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "uri"
                 ]
@@ -403,41 +403,41 @@
           },
           "fileCount": {
             "kind": "integer",
-            "count": 168
+            "count": 169
           },
           "integrity": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
           },
           "shasum": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
           },
           "signatures": {
             "kind": "array",
-            "count": 168,
+            "count": 169,
             "minItems": 2,
             "maxItems": 2,
             "items": {
               "kind": "object",
-              "count": 336,
+              "count": 338,
               "properties": {
                 "keyid": {
                   "kind": "string",
-                  "count": 336,
+                  "count": 338,
                   "formats": [
                     "plain"
                   ]
                 },
                 "sig": {
                   "kind": "string",
-                  "count": 336,
+                  "count": 338,
                   "formats": [
                     "base64"
                   ]
@@ -447,24 +447,24 @@
           },
           "tarball": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "uri"
             ]
           },
           "unpackedSize": {
             "kind": "integer",
-            "count": 168
+            "count": 169
           }
         }
       },
       "engines": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           "node": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
@@ -473,22 +473,22 @@
       },
       "exports": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           ".": {
             "kind": "object",
-            "count": 168,
+            "count": 169,
             "properties": {
               "default": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
               },
               "react-server": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
@@ -497,18 +497,18 @@
           },
           "./compiler-runtime": {
             "kind": "object",
-            "count": 168,
+            "count": 169,
             "properties": {
               "default": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
               },
               "react-server": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
@@ -517,18 +517,18 @@
           },
           "./jsx-dev-runtime": {
             "kind": "object",
-            "count": 168,
+            "count": 169,
             "properties": {
               "default": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
               },
               "react-server": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
@@ -537,18 +537,18 @@
           },
           "./jsx-runtime": {
             "kind": "object",
-            "count": 168,
+            "count": 169,
             "properties": {
               "default": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
               },
               "react-server": {
                 "kind": "string",
-                "count": 168,
+                "count": 169,
                 "formats": [
                   "plain"
                 ]
@@ -557,7 +557,7 @@
           },
           "./package.json": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
@@ -566,26 +566,26 @@
       },
       "gitHead": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "plain"
         ]
       },
       "homepage": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "uri"
         ]
       },
       "keywords": {
         "kind": "array",
-        "count": 168,
+        "count": 169,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "string",
-          "count": 168,
+          "count": 169,
           "formats": [
             "plain"
           ]
@@ -593,37 +593,37 @@
       },
       "license": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "plain"
         ]
       },
       "main": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "plain"
         ]
       },
       "maintainers": {
         "kind": "array",
-        "count": 168,
+        "count": 169,
         "minItems": 2,
         "maxItems": 2,
         "items": {
           "kind": "object",
-          "count": 336,
+          "count": 338,
           "properties": {
             "email": {
               "kind": "string",
-              "count": 336,
+              "count": 338,
               "formats": [
                 "email"
               ]
             },
             "name": {
               "kind": "string",
-              "count": 336,
+              "count": 338,
               "formats": [
                 "plain"
               ]
@@ -633,32 +633,32 @@
       },
       "name": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "plain"
         ]
       },
       "repository": {
         "kind": "object",
-        "count": 168,
+        "count": 169,
         "properties": {
           "directory": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
           },
           "type": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "plain"
             ]
           },
           "url": {
             "kind": "string",
-            "count": 168,
+            "count": 169,
             "formats": [
               "uri"
             ]
@@ -667,7 +667,7 @@
       },
       "version": {
         "kind": "string",
-        "count": 168,
+        "count": 169,
         "formats": [
           "semver"
         ]
@@ -675,7 +675,7 @@
     }
   },
   "fieldCount": 60,
-  "samples": 168,
+  "samples": 169,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:37.000Z",
   "weather": {
@@ -686,11 +686,11 @@
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
+      "checks": 3,
+      "ok": 3,
       "uptime": 1,
       "p50": 47,
-      "p95": 134
+      "p95": 53
     },
     "d7": {
       "checks": 23,
