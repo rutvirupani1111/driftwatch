@@ -1,6 +1,64 @@
 {
-  "generatedAt": "2026-12-25T01:18:35.931Z",
+  "generatedAt": "2026-12-29T17:14:28.530Z",
   "events": [
+    {
+      "id": "wikipedia-random@2026-12-29T17:14:24.000Z",
+      "apiId": "wikipedia-random",
+      "apiName": "Wikipedia REST: random summary",
+      "at": "2026-12-29T17:14:24.000Z",
+      "severity": "breaking",
+      "summary": "$.originalimage: field is missing (was present in all 170 baseline samples); +1 more (2 breaking)",
+      "fingerprintBefore": "a160383cfee096dd",
+      "fingerprintAfter": "4bc760d2b58008e0",
+      "changes": [
+        {
+          "path": "$.originalimage",
+          "kind": "removed",
+          "severity": "breaking",
+          "message": "field is missing (was present in all 170 baseline samples)",
+          "before": "object",
+          "after": "missing",
+          "beforeNode": {
+            "type": "object",
+            "properties": {
+              "height": {
+                "type": "integer"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "width": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        {
+          "path": "$.thumbnail",
+          "kind": "removed",
+          "severity": "breaking",
+          "message": "field is missing (was present in all 170 baseline samples)",
+          "before": "object",
+          "after": "missing",
+          "beforeNode": {
+            "type": "object",
+            "properties": {
+              "height": {
+                "type": "integer"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "width": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "open-library@2026-12-25T01:18:34.000Z",
       "apiId": "open-library",
