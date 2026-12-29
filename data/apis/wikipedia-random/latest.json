@@ -7,15 +7,15 @@
   "method": "GET",
   "docs": "https://en.wikipedia.org/api/rest_v1/",
   "description": "A different article on every call, so optional fields (coordinates, thumbnails) come and go: the learned contract has to cope.",
-  "checkedAt": "2026-12-29T07:01:54.000Z",
+  "checkedAt": "2026-12-29T17:14:24.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 240,
-  "sizeBytes": 2162,
+  "latencyMs": 319,
+  "sizeBytes": 1179,
   "contentType": "application/json; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/Summary/1.5.0\"",
   "error": null,
   "engine": "api-drift/shape@1",
-  "fingerprint": "a160383cfee096dd",
+  "fingerprint": "4bc760d2b58008e0",
   "contract": {
     "type": "object",
     "properties": {
@@ -124,7 +124,8 @@
           "width": {
             "type": "integer"
           }
-        }
+        },
+        "optional": true
       },
       "pageid": {
         "type": "integer"
@@ -146,7 +147,8 @@
           "width": {
             "type": "integer"
           }
-        }
+        },
+        "optional": true
       },
       "tid": {
         "type": "string",
@@ -183,40 +185,40 @@
   },
   "shape": {
     "kind": "object",
-    "count": 170,
+    "count": 171,
     "properties": {
       "content_urls": {
         "kind": "object",
-        "count": 170,
+        "count": 171,
         "properties": {
           "desktop": {
             "kind": "object",
-            "count": 170,
+            "count": 171,
             "properties": {
               "edit": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
               },
               "page": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
               },
               "revisions": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
               },
               "talk": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
@@ -225,32 +227,32 @@
           },
           "mobile": {
             "kind": "object",
-            "count": 170,
+            "count": 171,
             "properties": {
               "edit": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
               },
               "page": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
               },
               "revisions": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
               },
               "talk": {
                 "kind": "string",
-                "count": 170,
+                "count": 171,
                 "formats": [
                   "uri"
                 ]
@@ -279,64 +281,64 @@
       },
       "description": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "description_source": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "dir": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "displaytitle": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "extract": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "extract_html": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "lang": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "namespace": {
         "kind": "object",
-        "count": 170,
+        "count": 171,
         "properties": {
           "id": {
             "kind": "integer",
-            "count": 170
+            "count": 171
           },
           "text": {
             "kind": "string",
-            "count": 170,
+            "count": 171,
             "formats": [
               "empty"
             ]
@@ -366,11 +368,11 @@
       },
       "pageid": {
         "kind": "integer",
-        "count": 170
+        "count": 171
       },
       "revision": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "numeric-string"
         ]
@@ -398,46 +400,46 @@
       },
       "tid": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "uuid"
         ]
       },
       "timestamp": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "date-time"
         ]
       },
       "title": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "titles": {
         "kind": "object",
-        "count": 170,
+        "count": 171,
         "properties": {
           "canonical": {
             "kind": "string",
-            "count": 170,
+            "count": 171,
             "formats": [
               "plain"
             ]
           },
           "display": {
             "kind": "string",
-            "count": 170,
+            "count": 171,
             "formats": [
               "plain"
             ]
           },
           "normalized": {
             "kind": "string",
-            "count": 170,
+            "count": 171,
             "formats": [
               "plain"
             ]
@@ -446,14 +448,14 @@
       },
       "type": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "wikibase_item": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
@@ -461,20 +463,20 @@
     }
   },
   "fieldCount": 43,
-  "samples": 170,
+  "samples": 171,
   "firstSeenAt": "2026-10-22T21:50:47.000Z",
-  "contractSince": "2026-10-29T12:58:25.000Z",
+  "contractSince": "2026-12-29T17:14:24.000Z",
   "lastChange": {
-    "id": "wikipedia-random@2026-10-29T12:58:25.000Z",
-    "at": "2026-10-29T12:58:25.000Z",
-    "severity": "info",
-    "summary": "$.coordinates: new field (object) (1 info)"
+    "id": "wikipedia-random@2026-12-29T17:14:24.000Z",
+    "at": "2026-12-29T17:14:24.000Z",
+    "severity": "breaking",
+    "summary": "$.originalimage: field is missing (was present in all 170 baseline samples); +1 more (2 breaking)"
   },
   "weather": {
-    "condition": "sunny",
-    "headline": "Clear skies",
-    "reason": "Contract unchanged and responding normally.",
-    "since": "2026-10-29T12:58:25.000Z"
+    "condition": "storm",
+    "headline": "Storm",
+    "reason": "$.originalimage: field is missing (was present in all 170 baseline samples); +1 more (2 breaking)",
+    "since": "2026-12-29T17:14:24.000Z"
   },
   "stats": {
     "d1": {
@@ -482,20 +484,20 @@
       "ok": 3,
       "uptime": 1,
       "p50": 240,
-      "p95": 299
+      "p95": 319
     },
     "d7": {
       "checks": 22,
       "ok": 22,
       "uptime": 1,
-      "p50": 299,
+      "p50": 319,
       "p95": 1110
     },
     "d30": {
       "checks": 75,
       "ok": 75,
       "uptime": 1,
-      "p50": 266,
+      "p50": 280,
       "p95": 1377
     }
   }

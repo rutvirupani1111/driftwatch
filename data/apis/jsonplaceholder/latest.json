@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://jsonplaceholder.typicode.com/guide/",
   "description": "The fake REST API everyone has used in a tutorial.",
-  "checkedAt": "2026-12-29T07:01:55.000Z",
+  "checkedAt": "2026-12-29T17:14:24.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 89,
+  "latencyMs": 88,
   "sizeBytes": 292,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -35,34 +35,34 @@
   },
   "shape": {
     "kind": "object",
-    "count": 170,
+    "count": 171,
     "properties": {
       "body": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "id": {
         "kind": "integer",
-        "count": 170
+        "count": 171
       },
       "title": {
         "kind": "string",
-        "count": 170,
+        "count": 171,
         "formats": [
           "plain"
         ]
       },
       "userId": {
         "kind": "integer",
-        "count": 170
+        "count": 171
       }
     }
   },
   "fieldCount": 4,
-  "samples": 170,
+  "samples": 171,
   "firstSeenAt": "2026-10-22T21:45:37.000Z",
   "contractSince": "2026-10-22T22:15:40.000Z",
   "weather": {
@@ -83,7 +83,7 @@
       "checks": 22,
       "ok": 22,
       "uptime": 1,
-      "p50": 66,
+      "p50": 70,
       "p95": 308
     },
     "d30": {
