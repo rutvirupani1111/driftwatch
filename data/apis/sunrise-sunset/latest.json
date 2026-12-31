@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://sunrise-sunset.org/api",
   "description": "Sunrise, sunset and twilight times for Mumbai.",
-  "checkedAt": "2026-12-31T14:38:11.000Z",
+  "checkedAt": "2026-12-31T21:23:19.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 109,
+  "latencyMs": 73,
   "sizeBytes": 495,
   "contentType": "application/json",
   "error": null,
@@ -73,75 +73,75 @@
   },
   "shape": {
     "kind": "object",
-    "count": 177,
+    "count": 178,
     "properties": {
       "results": {
         "kind": "object",
-        "count": 177,
+        "count": 178,
         "properties": {
           "astronomical_twilight_begin": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "astronomical_twilight_end": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "civil_twilight_begin": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "civil_twilight_end": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "day_length": {
             "kind": "integer",
-            "count": 177
+            "count": 178
           },
           "nautical_twilight_begin": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "nautical_twilight_end": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "solar_noon": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "sunrise": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
           },
           "sunset": {
             "kind": "string",
-            "count": 177,
+            "count": 178,
             "formats": [
               "date-time"
             ]
@@ -150,14 +150,14 @@
       },
       "status": {
         "kind": "string",
-        "count": 177,
+        "count": 178,
         "formats": [
           "plain"
         ]
       },
       "tzid": {
         "kind": "string",
-        "count": 177,
+        "count": 178,
         "formats": [
           "plain"
         ]
@@ -165,7 +165,7 @@
     }
   },
   "fieldCount": 13,
-  "samples": 177,
+  "samples": 178,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -179,21 +179,21 @@
       "checks": 4,
       "ok": 4,
       "uptime": 1,
-      "p50": 116,
+      "p50": 109,
       "p95": 174
     },
     "d7": {
       "checks": 22,
       "ok": 22,
       "uptime": 1,
-      "p50": 127,
+      "p50": 116,
       "p95": 279
     },
     "d30": {
       "checks": 77,
       "ok": 77,
       "uptime": 1,
-      "p50": 137,
+      "p50": 136,
       "p95": 345
     }
   }
