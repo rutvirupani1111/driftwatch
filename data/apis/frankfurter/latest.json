@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://frankfurter.dev/",
   "description": "ECB reference rates for USD against INR, EUR and GBP.",
-  "checkedAt": "2027-01-01T17:22:06.000Z",
+  "checkedAt": "2027-01-01T23:34:45.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 256,
+  "latencyMs": 61,
   "sizeBytes": 97,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -47,43 +47,43 @@
   },
   "shape": {
     "kind": "object",
-    "count": 178,
+    "count": 179,
     "properties": {
       "amount": {
         "kind": "integer",
-        "count": 178
+        "count": 179
       },
       "base": {
         "kind": "string",
-        "count": 178,
+        "count": 179,
         "formats": [
           "plain"
         ]
       },
       "date": {
         "kind": "string",
-        "count": 178,
+        "count": 179,
         "formats": [
           "date"
         ]
       },
       "rates": {
         "kind": "object",
-        "count": 178,
+        "count": 179,
         "properties": {
           "EUR": {
             "kind": "number",
-            "count": 178,
+            "count": 179,
             "integral": 0
           },
           "GBP": {
             "kind": "number",
-            "count": 178,
+            "count": 179,
             "integral": 0
           },
           "INR": {
             "kind": "number",
-            "count": 178,
+            "count": 179,
             "integral": 9
           }
         }
@@ -91,7 +91,7 @@
     }
   },
   "fieldCount": 7,
-  "samples": 178,
+  "samples": 179,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -105,7 +105,7 @@
       "checks": 3,
       "ok": 3,
       "uptime": 1,
-      "p50": 74,
+      "p50": 61,
       "p95": 256
     },
     "d7": {
@@ -116,10 +116,10 @@
       "p95": 256
     },
     "d30": {
-      "checks": 78,
-      "ok": 77,
-      "uptime": 0.9871794871794872,
-      "p50": 152,
+      "checks": 79,
+      "ok": 78,
+      "uptime": 0.9873417721518988,
+      "p50": 151,
       "p95": 596
     }
   }
