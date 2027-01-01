@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://open-meteo.com/en/docs",
   "description": "Today's forecast for Mumbai. A real weather API, watched for weather.",
-  "checkedAt": "2026-12-31T21:23:19.000Z",
+  "checkedAt": "2027-01-01T06:50:19.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 103,
-  "sizeBytes": 1154,
+  "latencyMs": 70,
+  "sizeBytes": 1153,
   "contentType": "application/json; charset=utf-8",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -120,85 +120,85 @@
   },
   "shape": {
     "kind": "object",
-    "count": 166,
+    "count": 167,
     "properties": {
       "current": {
         "kind": "object",
-        "count": 166,
+        "count": 167,
         "properties": {
           "interval": {
             "kind": "integer",
-            "count": 166
+            "count": 167
           },
           "relative_humidity_2m": {
             "kind": "integer",
-            "count": 166
+            "count": 167
           },
           "temperature_2m": {
             "kind": "number",
-            "count": 166,
+            "count": 167,
             "integral": 19
           },
           "time": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "date-time"
             ]
           },
           "weather_code": {
             "kind": "integer",
-            "count": 166
+            "count": 167
           },
           "wind_speed_10m": {
             "kind": "number",
-            "count": 166,
+            "count": 167,
             "integral": 24
           }
         }
       },
       "current_units": {
         "kind": "object",
-        "count": 166,
+        "count": 167,
         "properties": {
           "interval": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "relative_humidity_2m": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "temperature_2m": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "time": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "weather_code": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "wind_speed_10m": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
@@ -207,36 +207,36 @@
       },
       "elevation": {
         "kind": "integer",
-        "count": 166
+        "count": 167
       },
       "generationtime_ms": {
         "kind": "number",
-        "count": 166,
+        "count": 167,
         "integral": 0
       },
       "hourly": {
         "kind": "object",
-        "count": 166,
+        "count": 167,
         "properties": {
           "temperature_2m": {
             "kind": "array",
-            "count": 166,
+            "count": 167,
             "minItems": 24,
             "maxItems": 24,
             "items": {
               "kind": "number",
-              "count": 3984,
-              "integral": 361
+              "count": 4008,
+              "integral": 364
             }
           },
           "time": {
             "kind": "array",
-            "count": 166,
+            "count": 167,
             "minItems": 24,
             "maxItems": 24,
             "items": {
               "kind": "string",
-              "count": 3984,
+              "count": 4008,
               "formats": [
                 "date-time"
               ]
@@ -246,18 +246,18 @@
       },
       "hourly_units": {
         "kind": "object",
-        "count": 166,
+        "count": 167,
         "properties": {
           "temperature_2m": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
           },
           "time": {
             "kind": "string",
-            "count": 166,
+            "count": 167,
             "formats": [
               "plain"
             ]
@@ -266,36 +266,36 @@
       },
       "latitude": {
         "kind": "number",
-        "count": 166,
+        "count": 167,
         "integral": 0
       },
       "longitude": {
         "kind": "number",
-        "count": 166,
+        "count": 167,
         "integral": 0
       },
       "timezone": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "timezone_abbreviation": {
         "kind": "string",
-        "count": 166,
+        "count": 167,
         "formats": [
           "plain"
         ]
       },
       "utc_offset_seconds": {
         "kind": "integer",
-        "count": 166
+        "count": 167
       }
     }
   },
   "fieldCount": 27,
-  "samples": 166,
+  "samples": 167,
   "firstSeenAt": "2026-10-22T21:45:35.000Z",
   "contractSince": "2026-10-29T05:45:42.000Z",
   "weather": {
@@ -306,11 +306,11 @@
   },
   "stats": {
     "d1": {
-      "checks": 4,
-      "ok": 4,
+      "checks": 3,
+      "ok": 3,
       "uptime": 1,
       "p50": 103,
-      "p95": 400
+      "p95": 115
     },
     "d7": {
       "checks": 22,
@@ -320,9 +320,9 @@
       "p95": 255
     },
     "d30": {
-      "checks": 77,
-      "ok": 76,
-      "uptime": 0.987012987012987,
+      "checks": 78,
+      "ok": 77,
+      "uptime": 0.9871794871794872,
       "p50": 89,
       "p95": 242
     }
