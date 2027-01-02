@@ -7,11 +7,11 @@
   "method": "GET",
   "docs": "https://docs.coingecko.com/reference/simple-price",
   "description": "Bitcoin and Ether prices in USD and INR from the keyless public API.",
-  "checkedAt": "2027-01-01T23:34:45.000Z",
+  "checkedAt": "2027-01-02T06:06:22.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 52,
-  "sizeBytes": 282,
+  "latencyMs": 101,
+  "sizeBytes": 280,
   "contentType": "application/json; charset=utf-8",
   "error": null,
   "engine": "api-drift/shape@1",
@@ -63,33 +63,33 @@
   },
   "shape": {
     "kind": "object",
-    "count": 180,
+    "count": 181,
     "properties": {
       "bitcoin": {
         "kind": "object",
-        "count": 180,
+        "count": 181,
         "properties": {
           "inr": {
             "kind": "integer",
-            "count": 180
+            "count": 181
           },
           "inr_24h_change": {
             "kind": "number",
-            "count": 180,
+            "count": 181,
             "integral": 0,
             "negative": true
           },
           "last_updated_at": {
             "kind": "integer",
-            "count": 180
+            "count": 181
           },
           "usd": {
             "kind": "integer",
-            "count": 180
+            "count": 181
           },
           "usd_24h_change": {
             "kind": "number",
-            "count": 180,
+            "count": 181,
             "integral": 0,
             "negative": true
           }
@@ -97,30 +97,30 @@
       },
       "ethereum": {
         "kind": "object",
-        "count": 180,
+        "count": 181,
         "properties": {
           "inr": {
             "kind": "integer",
-            "count": 180
+            "count": 181
           },
           "inr_24h_change": {
             "kind": "number",
-            "count": 180,
+            "count": 181,
             "integral": 0,
             "negative": true
           },
           "last_updated_at": {
             "kind": "integer",
-            "count": 180
+            "count": 181
           },
           "usd": {
             "kind": "number",
-            "count": 180,
+            "count": 181,
             "integral": 0
           },
           "usd_24h_change": {
             "kind": "number",
-            "count": 180,
+            "count": 181,
             "integral": 0,
             "negative": true
           }
@@ -129,7 +129,7 @@
     }
   },
   "fieldCount": 12,
-  "samples": 180,
+  "samples": 181,
   "firstSeenAt": "2026-10-22T21:45:36.000Z",
   "contractSince": "2026-10-22T22:15:39.000Z",
   "weather": {
@@ -140,8 +140,8 @@
   },
   "stats": {
     "d1": {
-      "checks": 3,
-      "ok": 3,
+      "checks": 4,
+      "ok": 4,
       "uptime": 1,
       "p50": 83,
       "p95": 179
@@ -150,15 +150,15 @@
       "checks": 22,
       "ok": 22,
       "uptime": 1,
-      "p50": 145,
+      "p50": 141,
       "p95": 235
     },
     "d30": {
-      "checks": 79,
-      "ok": 79,
+      "checks": 80,
+      "ok": 80,
       "uptime": 1,
-      "p50": 143,
-      "p95": 367
+      "p50": 141,
+      "p95": 280
     }
   }
 }
