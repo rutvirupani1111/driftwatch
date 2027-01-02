@@ -7,10 +7,10 @@
   "method": "GET",
   "docs": "https://api.stackexchange.com/docs/info",
   "description": "Totals and rates for Stack Overflow, wrapped in the Stack Exchange envelope.",
-  "checkedAt": "2027-01-02T06:06:20.000Z",
+  "checkedAt": "2027-01-02T13:39:34.000Z",
   "ok": true,
   "status": 200,
-  "latencyMs": 159,
+  "latencyMs": 145,
   "sizeBytes": 405,
   "contentType": "application/json; charset=utf-8",
   "error": null,
@@ -80,94 +80,94 @@
   },
   "shape": {
     "kind": "object",
-    "count": 182,
+    "count": 183,
     "properties": {
       "has_more": {
         "kind": "boolean",
-        "count": 182
+        "count": 183
       },
       "items": {
         "kind": "array",
-        "count": 182,
+        "count": 183,
         "minItems": 1,
         "maxItems": 1,
         "items": {
           "kind": "object",
-          "count": 182,
+          "count": 183,
           "properties": {
             "answers_per_minute": {
               "kind": "number",
-              "count": 182,
+              "count": 183,
               "integral": 0
             },
             "api_revision": {
               "kind": "string",
-              "count": 182,
+              "count": 183,
               "formats": [
                 "phone"
               ]
             },
             "badges_per_minute": {
               "kind": "number",
-              "count": 182,
+              "count": 183,
               "integral": 0
             },
             "new_active_users": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "questions_per_minute": {
               "kind": "number",
-              "count": 182,
+              "count": 183,
               "integral": 0
             },
             "total_accepted": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_answers": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_badges": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_comments": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_questions": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_unanswered": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_users": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             },
             "total_votes": {
               "kind": "integer",
-              "count": 182
+              "count": 183
             }
           }
         }
       },
       "quota_max": {
         "kind": "integer",
-        "count": 182
+        "count": 183
       },
       "quota_remaining": {
         "kind": "integer",
-        "count": 182
+        "count": 183
       }
     }
   },
   "fieldCount": 17,
-  "samples": 182,
+  "samples": 183,
   "firstSeenAt": "2026-10-22T21:45:34.000Z",
   "contractSince": "2026-10-22T22:15:37.000Z",
   "weather": {
@@ -181,7 +181,7 @@
       "checks": 4,
       "ok": 4,
       "uptime": 1,
-      "p50": 135,
+      "p50": 145,
       "p95": 173
     },
     "d7": {
@@ -192,8 +192,8 @@
       "p95": 223
     },
     "d30": {
-      "checks": 80,
-      "ok": 80,
+      "checks": 81,
+      "ok": 81,
       "uptime": 1,
       "p50": 133,
       "p95": 208
